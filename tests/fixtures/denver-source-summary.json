@@ -1,0 +1,310 @@
+{
+  "rms": 34.604924633993456,
+  "closed": 76,
+  "surfaces": [
+    {
+      "file": "VHF_Left_Muscle_AdductorBrevis_smooth.stl",
+      "vertexHash": "a71644978194c5cd5463fb0970411544341216e6528973e5640a897e13382670"
+    },
+    {
+      "file": "VHF_Left_Muscle_AdductorLongus_smooth.stl",
+      "vertexHash": "8ed7fedcc3bf607d51c9610c4977f6b46d2511ce36c1b05e4e67d3e3a56cc835"
+    },
+    {
+      "file": "VHF_Left_Muscle_AdductorMagnus_smooth.stl",
+      "vertexHash": "8cae9771537c1bf2949ac46203adc9e444ff23113a6a39e0024204aad58e934d"
+    },
+    {
+      "file": "VHF_Left_Muscle_BicepsFemorisLong_smooth.stl",
+      "vertexHash": "592f2c837d671677e63cdf85f5fcc246bc8ed75725cc33d2ca5839df8b2e3caf"
+    },
+    {
+      "file": "VHF_Left_Muscle_BicepsFemorisShort_smooth.stl",
+      "vertexHash": "54a91c81b76ee6e2c42980031ac807a302114e23207a870a33f1bc69e1a816de"
+    },
+    {
+      "file": "VHF_Left_Muscle_ExtensorDigitorumLongus_smooth.stl",
+      "vertexHash": "655cc4503b90dedde3c390fc807f9ae907107d4cb15b084956312810593447e1"
+    },
+    {
+      "file": "VHF_Left_Muscle_ExtensorHallucisLongus_smooth.stl",
+      "vertexHash": "cd1e61512b400adefa73db4c3710d0c09681f76a6585bd4e86c52f79d330281a"
+    },
+    {
+      "file": "VHF_Left_Muscle_FlexorDigitorumLongus_smooth.stl",
+      "vertexHash": "0b27ad5acac11b70dd7bf9da49e93035af11b80075640b7a082c28db0f010245"
+    },
+    {
+      "file": "VHF_Left_Muscle_FlexorHallucisLongus_smooth.stl",
+      "vertexHash": "e81d57f0c819097119a9e3c9c7d78f09891ae9fe2fc107baff764a99d12b8ec2"
+    },
+    {
+      "file": "VHF_Left_Muscle_GastrocnemiusLateral_smooth.stl",
+      "vertexHash": "476ecd82eb404348c47f433565303a47459a0b003fc8fba1e5ae4b4b6656de36"
+    },
+    {
+      "file": "VHF_Left_Muscle_GastrocnemiusMedial_smooth.stl",
+      "vertexHash": "eab643d9c309ded1ca46dc589105bfe65a8c1326da7b62bb9fb5e3f959553441"
+    },
+    {
+      "file": "VHF_Left_Muscle_GluteusMaximus_smooth.stl",
+      "vertexHash": "1ec17a3b1fbd5b0eb660617db92e54c82465940cdaf3356c29e0ded0e478ff52"
+    },
+    {
+      "file": "VHF_Left_Muscle_GluteusMedius_smooth.stl",
+      "vertexHash": "a511957b0260db5939048400210d46b3297c131c02bd85336a377cdae0af1863"
+    },
+    {
+      "file": "VHF_Left_Muscle_GluteusMinimus_smooth.stl",
+      "vertexHash": "2257c3348f81f6dd306971294f310b84366c2ef9488101571434ead68ea18e50"
+    },
+    {
+      "file": "VHF_Left_Muscle_Gracilis_smooth.stl",
+      "vertexHash": "e87ef9b5f9b94e9c929a7cbfeb03b12713dca6496a95796172318dd847bc9107"
+    },
+    {
+      "file": "VHF_Left_Muscle_Illiacus_smooth.stl",
+      "vertexHash": "237a4f874883d23e4006a58e34daa72126a397e24685618d554d9eef72b0a40b"
+    },
+    {
+      "file": "VHF_Left_Muscle_InferiorGemellus_smooth.stl",
+      "vertexHash": "80d89da1f233feec807558f76c557925f8b4d01595d3a97fbf5ce02be6a75e83"
+    },
+    {
+      "file": "VHF_Left_Muscle_ObturatorExternus_smooth.stl",
+      "vertexHash": "62765abb2f03b53c76aac947ec49086664df993d8f9b0ec6b2fa298d534122e6"
+    },
+    {
+      "file": "VHF_Left_Muscle_ObturatorInternus_smooth.stl",
+      "vertexHash": "f1c6951380cb1b2e83198b5f963641b94924e64a5f8188109af2c36245f321ed"
+    },
+    {
+      "file": "VHF_Left_Muscle_Pectineus_smooth.stl",
+      "vertexHash": "e45be4cfceb5bb0a0f6f5f4f480c33545e6276201e352ce6fd39af2216831afd"
+    },
+    {
+      "file": "VHF_Left_Muscle_PeroneusLongus_smooth.stl",
+      "vertexHash": "5a19e40264c7951e675b6fbbb1f2d9700bec8e2e12d72fbcc701eb8f55da1c98"
+    },
+    {
+      "file": "VHF_Left_Muscle_Piriformis_smooth.stl",
+      "vertexHash": "ee827a8b8b5196690f665330727afbf1bd4a9a28d178da5c6a2531d05934d4c7"
+    },
+    {
+      "file": "VHF_Left_Muscle_Plantaris_smooth.stl",
+      "vertexHash": "1267752d41a892937a6b1ed0903f8a24f2e6775cc9070281c637361d3d97bcc0"
+    },
+    {
+      "file": "VHF_Left_Muscle_Popliteus_smooth.stl",
+      "vertexHash": "607b5078f94696f124ede29d524ae780ce8682cd170a183b8d9c7936ea1cc45e"
+    },
+    {
+      "file": "VHF_Left_Muscle_PsoasMajor_smooth.stl",
+      "vertexHash": "ae9c01abc55d715366d00ed064be4eac17fab18e8d8d434fd4b8342f3b5ca73f"
+    },
+    {
+      "file": "VHF_Left_Muscle_QuadratusFemoris_smooth.stl",
+      "vertexHash": "f81c9e3f6698099371d971859ff96618a00aa0e1017fc6677802850be6362cfd"
+    },
+    {
+      "file": "VHF_Left_Muscle_RectusFemoris_smooth.stl",
+      "vertexHash": "8c554cb2c8213c4f3d821b4822c1725e50a7fdcf4b29aadf8fa743b02f193b1c"
+    },
+    {
+      "file": "VHF_Left_Muscle_Sartorius_smooth.stl",
+      "vertexHash": "8c79ce592cb6bfb5c3c4421e822e0785870033ddfe280a04b555cf83076cd862"
+    },
+    {
+      "file": "VHF_Left_Muscle_Semimembranosus_smooth.stl",
+      "vertexHash": "bca14873d246e32327d9a86c87d3d89d4daf346b16a67fe4666d8a19fc4b8d0d"
+    },
+    {
+      "file": "VHF_Left_Muscle_Semitendinosus_smooth.stl",
+      "vertexHash": "1cf4d23347784eb73dd09c46de4a6c2f5bad3425e81d7dacbde6bc6011948112"
+    },
+    {
+      "file": "VHF_Left_Muscle_Soleus_smooth.stl",
+      "vertexHash": "1d53f351d80cdaf8be0a90882ab7a148d5886bbb8cf5d4df683928ccce884265"
+    },
+    {
+      "file": "VHF_Left_Muscle_SuperiorGemellus_smooth.stl",
+      "vertexHash": "eb3396dd7b70d393190a1ec0bafa36a4481253fffffd6531140be163beac5c5f"
+    },
+    {
+      "file": "VHF_Left_Muscle_TensorFasciaeLatae_smooth.stl",
+      "vertexHash": "9a4e5206b8339bb72da7b6eb7859884a7ce33f96cdd3a5ec6824f1954562b9ff"
+    },
+    {
+      "file": "VHF_Left_Muscle_TibialisAnterior_smooth.stl",
+      "vertexHash": "8200b2f7922f66aa1240cc4389d1eb88e0395f116a3dc3326cee487c6fe9fc85"
+    },
+    {
+      "file": "VHF_Left_Muscle_TibialisPosterior_smooth.stl",
+      "vertexHash": "a6e13276ef0d8edadb6626dccf5a17a8d193d37f4c3802e0b8f08900656ab106"
+    },
+    {
+      "file": "VHF_Left_Muscle_VastusIntermedius_smooth.stl",
+      "vertexHash": "52ef27ce83a4ad9164d1d57ef649c21ddd246bc04df47bdefe9ce5a0f2db9361"
+    },
+    {
+      "file": "VHF_Left_Muscle_VastusLateralis_smooth.stl",
+      "vertexHash": "f0cb34f958149331da62009048362455b3729e1ee3b286063ee7cbcf18477aa8"
+    },
+    {
+      "file": "VHF_Left_Muscle_VastusMedialis_smooth.stl",
+      "vertexHash": "197bac5d4985a149e0fb94d8c133161f183e3b71386ad342b74e204bd8e28800"
+    },
+    {
+      "file": "VHF_Right_Muscle_AdductorBrevis_smooth.stl",
+      "vertexHash": "c1398fdba422aedb97c8ae36b4ce0ef2e20508a72f081e0832083026572c2dac"
+    },
+    {
+      "file": "VHF_Right_Muscle_AdductorLongus_smooth.stl",
+      "vertexHash": "62623cb7b6427f7dcf66b90a1668cdb9adbe54b8301b468c978ed1922c34ccca"
+    },
+    {
+      "file": "VHF_Right_Muscle_AdductorMagnus_smooth.stl",
+      "vertexHash": "7e62ebb6c963b259778f2b0a2b4cb2f2a3391707e30dde7a002c8a5ba663038d"
+    },
+    {
+      "file": "VHF_Right_Muscle_BicepsFemorisLongHead_smooth.stl",
+      "vertexHash": "9738e54f5a072979e539716fc796ddcade03eebd87d073e64bc5ba105a213876"
+    },
+    {
+      "file": "VHF_Right_Muscle_BicepsFemorisShortHead_smooth.stl",
+      "vertexHash": "d1dfe623b558744fc00654c9e45e10fa5af81adab687c142e2630db1e2d8f336"
+    },
+    {
+      "file": "VHF_Right_Muscle_ExtensorDigitorumLongus_smooth.stl",
+      "vertexHash": "da5e92858bbe8faadd59105aff5dea28bd19337df07d8d505e8939429d8d7d69"
+    },
+    {
+      "file": "VHF_Right_Muscle_ExtensorHallucisLongus_smooth.stl",
+      "vertexHash": "afe17cb35cfc6d1c725d711f93bce8683c370ae7c3c0842d2c6261cb8f07111e"
+    },
+    {
+      "file": "VHF_Right_Muscle_FlexorDigitorumLongus_smooth.stl",
+      "vertexHash": "7a5a8a02784bfc468008de844ce4509fa0e307e0f953ebf884abfb687ede061e"
+    },
+    {
+      "file": "VHF_Right_Muscle_FlexorHallucisLongus_smooth.stl",
+      "vertexHash": "4a6809dc65e0ce24553aefc6e0a0c36e93cb55f57dc944485eff932f13a5e7c9"
+    },
+    {
+      "file": "VHF_Right_Muscle_GastrocnemiusLateral_smooth.stl",
+      "vertexHash": "086c7b382aabc8eb0105b6480194e88344cd53903cc128dad29ee763b289bac3"
+    },
+    {
+      "file": "VHF_Right_Muscle_GastrocnemiusMedial_smooth.stl",
+      "vertexHash": "3945b075ed1d4e8380c441c89fd6faef92dc5930c0c456955533774ca7e5d25f"
+    },
+    {
+      "file": "VHF_Right_Muscle_GluteusMaximus_smooth.stl",
+      "vertexHash": "eceedb413a5f21feb327617023b91139b33eafd87ebe175e31a7f88b8fef930a"
+    },
+    {
+      "file": "VHF_Right_Muscle_GluteusMedius_smooth.stl",
+      "vertexHash": "add56118a7884a214b96ffbc961dccc1ee8cb38a430c7be8773dd05f50772288"
+    },
+    {
+      "file": "VHF_Right_Muscle_GluteusMinimus_smooth.stl",
+      "vertexHash": "d5e1c0d7899b067eba5ada6f3db5c23217959cc1e227d5cf51cd2eb3bfb98873"
+    },
+    {
+      "file": "VHF_Right_Muscle_Gracilis_smooth.stl",
+      "vertexHash": "d84b20fa2550cd2b5a623895bd0785e3038c36463a85156677d74ce24b30b1fc"
+    },
+    {
+      "file": "VHF_Right_Muscle_Illiacus_smooth.stl",
+      "vertexHash": "970554c92661f4ac5196fdbb70094af3f3c3c004f0ca5cfeec48d28e145cc912"
+    },
+    {
+      "file": "VHF_Right_Muscle_InferiorGemellus_smooth.stl",
+      "vertexHash": "d913533f2e9b10221249a3db09a0faa349d793967345c2cc83cb10ab6eb69a6b"
+    },
+    {
+      "file": "VHF_Right_Muscle_ObturatorExternus_smooth.stl",
+      "vertexHash": "e5ea58fbe4af8b7dc4b4a6fbe809b1945ef18d07325f9dc5e6cefdc39daa8fa5"
+    },
+    {
+      "file": "VHF_Right_Muscle_ObturatorInternus_smooth.stl",
+      "vertexHash": "71190b34e931e025773ab6e81900e650ef9fc3e6d7bd2e488ae6d8a373387ee7"
+    },
+    {
+      "file": "VHF_Right_Muscle_Pectineus_smooth.stl",
+      "vertexHash": "6e502802869058cc54fb9346c09ef35995f320a0ec28dee7572b1293fdd95242"
+    },
+    {
+      "file": "VHF_Right_Muscle_PeroneusLongus_smooth.stl",
+      "vertexHash": "4b5faa56fc0046240840a5884bbf205f3cb390c0a6507f11d6e6bcb536e6a534"
+    },
+    {
+      "file": "VHF_Right_Muscle_Piriformis_smooth.stl",
+      "vertexHash": "cfad5765b677c36caa5168a3159a8aca50d90c27258206b74e9cc0b79a626586"
+    },
+    {
+      "file": "VHF_Right_Muscle_Plantaris_smooth.stl",
+      "vertexHash": "757d030fd49e336c384fdafd342d5fb23e727c88396bb9ab402c7f85e46b06e7"
+    },
+    {
+      "file": "VHF_Right_Muscle_Popliteus_smooth.stl",
+      "vertexHash": "70558ea0c71b796081fc507bfc3441e75ba2c877955589fed4436667bd7fdad1"
+    },
+    {
+      "file": "VHF_Right_Muscle_PsoasMajor_smooth.stl",
+      "vertexHash": "d1add42a78822a3f6a9ae8321586962befa0f65bcccab7c0fe06b21f10ebf498"
+    },
+    {
+      "file": "VHF_Right_Muscle_QuadratisFemoris_smooth.stl",
+      "vertexHash": "1323a0ef18fd687fa86c8e0a211ad103b57bbc82b77a2fc272afda2b41e01752"
+    },
+    {
+      "file": "VHF_Right_Muscle_RectusFemoris_smooth.stl",
+      "vertexHash": "bc17cb6a3f4fa8bb12d691dc153b2c37528879c8c8374d1d402c5dd62fed6e08"
+    },
+    {
+      "file": "VHF_Right_Muscle_Sartorius_smooth.stl",
+      "vertexHash": "1ab978d675f691b8ac50cdb542d72b632479b58ca30931adf229762f3b9db150"
+    },
+    {
+      "file": "VHF_Right_Muscle_Semimembranosus_smooth.stl",
+      "vertexHash": "1ace109e0da4fd3114ae67a450874bd046b4f24693195684a0eed81ebe988af3"
+    },
+    {
+      "file": "VHF_Right_Muscle_Semitendonosus_smooth.stl",
+      "vertexHash": "2771bd6ce194d0edd866102e217a8259445181233c0812724990a8dbbbea154d"
+    },
+    {
+      "file": "VHF_Right_Muscle_Soleus_smooth.stl",
+      "vertexHash": "8600e4a36bc155ba66907f8465d20e90434843f7022169375e46c71728ff54ab"
+    },
+    {
+      "file": "VHF_Right_Muscle_SuperiorGemellus_smooth.stl",
+      "vertexHash": "9e3d40a01a2e804f02ac67f1d02bfda49b83ddb1758a4fe90f198dab97ba5d77"
+    },
+    {
+      "file": "VHF_Right_Muscle_TensorFasciaeLatae_smooth.stl",
+      "vertexHash": "5538282c6d01c5f0575050223ce76b3ded018c63db9cffccd9774e10bb1b84d2"
+    },
+    {
+      "file": "VHF_Right_Muscle_TibialisAnterior_smooth.stl",
+      "vertexHash": "333ae4e7077bf0bc23fded2d8f2dd074bbaa38381cf1f1b3afc8d07314e3192a"
+    },
+    {
+      "file": "VHF_Right_Muscle_TibialisPosterior_smooth.stl",
+      "vertexHash": "85ec1584c73d53adfe4356d7ab1a432d17d90ce02734bc1a7ca13e78acf90b35"
+    },
+    {
+      "file": "VHF_Right_Muscle_VastusIntermedius_smooth.stl",
+      "vertexHash": "34e4a38859d46fdb6e7c5f6ea986eba6167c8436e9fdce0b3de7f6da81a8a138"
+    },
+    {
+      "file": "VHF_Right_Muscle_VastusLateralis_smooth.stl",
+      "vertexHash": "be32fd26b41caada9cb604ea78abd5440f77b82ddc4d09fd36a59bb6ef730bcb"
+    },
+    {
+      "file": "VHF_Right_Muscle_VastusMedialis_smooth.stl",
+      "vertexHash": "d2d59e3b832e6c9eb38a584aaaccee1d3bf0a12e03be2540030a724e2eda940d"
+    }
+  ]
+}

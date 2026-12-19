@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.glb binary
+*.ktx2 binary
+*.hdr binary
+*.exr binary
+*.wasm binary
+*.bcif binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.woff2 binary

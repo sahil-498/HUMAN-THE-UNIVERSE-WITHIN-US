@@ -1,0 +1,148 @@
+/**
+ * HUMAN — The Universe Within
+ * Design System Tokens ("Nocturne Observatory")
+ * =============================================
+ * Perceptually uniform OKLCH color architecture, three-voice self-hosted typography
+ * (Bodoni Moda, Atkinson Hyperlegible Next, Geist Mono), spacing grid, radii,
+ * elevation, motion regimes, and deterministic 7-tier z-index hierarchy.
+ */
+
+:root {
+  color-scheme: dark;
+
+  /* ── Surface Hierarchy (Obsidian Dark-Field -> Elevated Instrument Rails) ── */
+  --surface-void: oklch(0.115 0.009 248);               /* ~#050608 primary void */
+  --surface-canvas-glow: oklch(0.175 0.018 242);        /* subtle studio backdrop depth */
+  --surface-panel: oklch(0.165 0.011 245 / 0.86);       /* ~#101419 primary rail */
+  --surface-panel-solid: oklch(0.162 0.011 245);        /* ~#101419 opaque popover/modal */
+  --surface-panel-elevated: oklch(0.205 0.013 245 / 0.94);
+  --surface-panel-subtle: oklch(0.185 0.011 245 / 0.62);
+  --surface-control: oklch(0.215 0.013 245 / 0.72);
+  --surface-control-hover: oklch(0.265 0.016 242 / 0.88);
+  --surface-control-active: oklch(0.295 0.025 186 / 0.52);
+
+  /* Backward-compatible aliases */
+  --surface-hud: var(--surface-panel);
+  --surface-hud-solid: var(--surface-panel-solid);
+  --surface-hud-elevated: var(--surface-panel-elevated);
+  --surface-interactive: var(--surface-control);
+  --surface-interactive-hover: var(--surface-control-hover);
+
+  /* ── Signature Semantic Accents (WCAG 2.2 AA verified on void & panel) ── */
+  --accent-bio: oklch(0.865 0.125 178);                 /* ~#5EEAD4 bioluminescent teal */
+  --accent-bio-muted: oklch(0.76 0.105 178);
+  --accent-bio-surface: oklch(0.265 0.052 178 / 0.36);
+  --accent-bio-border: oklch(0.78 0.11 178 / 0.48);
+
+  --accent-cardio: oklch(0.635 0.195 16);               /* ~#E5485D arterial crimson */
+  --accent-cardio-surface: oklch(0.26 0.075 18 / 0.40);
+  --accent-cardio-border: oklch(0.65 0.18 18 / 0.50);
+
+  --accent-neural: oklch(0.815 0.12 82);                /* ~#EAB86A neural gold */
+  --accent-neural-surface: oklch(0.27 0.055 80 / 0.38);
+
+  --accent-micro: oklch(0.745 0.145 292);               /* ~#A78BFA molecular violet */
+  --accent-micro-surface: oklch(0.265 0.068 292 / 0.38);
+  --accent-micro-border: oklch(0.745 0.145 292 / 0.48);
+
+  --surface-accent-subtle: var(--accent-bio-surface);
+  --surface-accent-strong: var(--accent-bio);
+  --surface-warning-subtle: var(--accent-neural-surface);
+  --surface-danger-subtle: var(--accent-cardio-surface);
+
+  /* ── Hairline Borders & High-Visibility Focus ── */
+  --border-hairline: oklch(0.96 0.004 245 / 0.10);
+  --border-subtle: oklch(0.96 0.004 245 / 0.14);
+  --border-strong: oklch(0.96 0.004 245 / 0.24);
+  --border-accent: var(--accent-bio-border);
+  --border-focus: oklch(0.865 0.125 178 / 0.95);
+
+  /* ── Ink Hierarchy (Contrast Verified on #050608 and #101419) ── */
+  --ink-primary: oklch(0.962 0.004 165);                /* ~#F2F4F3, >= 16:1 on void */
+  --ink-secondary: oklch(0.745 0.015 245);              /* ~#A0A9B2, >= 7.8:1 on void */
+  --ink-tertiary: oklch(0.625 0.015 245);               /* >= 5.1:1 on void, >= 4.7:1 on panel */
+  --ink-on-accent: oklch(0.14 0.015 190);               /* high contrast dark ink on #5EEAD4 CTA */
+  --ink-accent: var(--accent-bio);
+  --ink-success: oklch(0.81 0.13 158);
+  --ink-warning: var(--accent-neural);
+  --ink-danger: oklch(0.75 0.165 20);
+
+  /* ── 17 Biological System Accent Tokens (CVD-Safe ΔL >= 0.16 Arterial vs Venous) ── */
+  --sys-skeletal: oklch(0.86 0.032 84);
+  --sys-muscular: oklch(0.68 0.145 26);
+  --sys-nervous: var(--accent-neural);
+  --sys-cardiovascular: var(--accent-cardio);
+  --sys-venous: oklch(0.63 0.11 268);
+  --sys-respiratory: oklch(0.78 0.105 205);
+  --sys-digestive: oklch(0.74 0.115 56);
+  --sys-urinary: oklch(0.71 0.125 38);
+  --sys-endocrine: oklch(0.79 0.125 74);
+  --sys-lymphatic: oklch(0.77 0.125 148);
+  --sys-immune: oklch(0.79 0.115 166);
+  --sys-integumentary: oklch(0.78 0.068 54);
+  --sys-reproductive: oklch(0.73 0.125 352);
+  --sys-sensory: oklch(0.81 0.088 228);
+  --sys-tissues: oklch(0.76 0.095 275);
+  --sys-cells: var(--accent-bio);
+  --sys-organelles: oklch(0.77 0.13 310);
+  --sys-molecular: var(--accent-micro);
+
+  /* ── Three-Voice Self-Hosted Typography (SIL OFL 1.1) ── */
+  --font-display: "Bodoni Moda Variable", Georgia, "Times New Roman", serif;
+  --font-sans: "Atkinson Hyperlegible Next Variable", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "Geist Mono Variable", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* ── Fluid Typography Scale ── */
+  --text-hero: clamp(2.5rem, 4.9vw, 4.6rem);
+  --text-title: clamp(1.375rem, 2.2vw, 1.875rem);
+  --text-heading: 1.0625rem;
+  --text-body: 0.875rem;
+  --text-label: 0.75rem;
+  --text-micro: 0.6875rem;
+
+  /* ── Spatial Spacing Grid (4px base) ── */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+
+  /* ── Layout Geometry ── */
+  --header-height: 3.25rem;                             /* 52px single-row bar */
+  --rail-left-width: 18.75rem;                          /* 300px collapsible system navigator */
+  --rail-right-width: 23rem;                            /* 368px contextual anatomy inspector */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+
+  /* ── Optical Radii (Nested Radius Discipline) ── */
+  --radius-xs: 0.375rem;                                /* 6px */
+  --radius-sm: 0.5rem;                                  /* 8px */
+  --radius-md: 0.75rem;                                 /* 12px */
+  --radius-lg: 0.875rem;                                /* 14px */
+  --radius-pill: 9999px;
+
+  /* ── Elevation & Shadow Language (Soft offset depth, no zero-offset neon halos) ── */
+  --shadow-panel: 0 18px 42px oklch(0.03 0.004 250 / 0.58);
+  --shadow-elevated: 0 24px 56px oklch(0.02 0.004 250 / 0.72);
+  --shadow-chip: 0 10px 28px oklch(0.03 0.004 250 / 0.62);
+
+  /* ── Motion Durations & Easing Regimes ── */
+  --dur-instant: 120ms;
+  --dur-fast: 180ms;
+  --dur-panel: 300ms;
+  --dur-stage: 520ms;
+  --ease-tactile: cubic-bezier(0.2, 0, 0, 1);
+  --ease-instrument: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* ── Deterministic 7-Tier Z-Index Registry ── */
+  --z-canvas: 0;
+  --z-spatial-anchors: 10;
+  --z-narrative-rail: 20;
+  --z-hud-chrome: 30;
+  --z-inspector: 40;
+  --z-hover-chip: 50;
+  --z-modal: 60;
+}

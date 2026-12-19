@@ -1,0 +1,617 @@
+/* Restrict Tailwind class scanning to application source (excludes .agents/ skill markdown & docs/) */
+@import "tailwindcss" source(none);
+@source "../";
+@import "./tokens.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  background-color: var(--surface-void);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (pointer: fine) {
+  html {
+    overscroll-behavior: none;
+  }
+}
+
+/* Themed browser text selection & caret */
+::selection {
+  background-color: var(--accent-bio-surface);
+  color: var(--ink-primary);
+}
+
+input,
+textarea {
+  caret-color: var(--accent-bio);
+}
+
+/* Editorial Display Voice */
+.font-editorial {
+  font-family: var(--font-display);
+  font-feature-settings: "kern" 1, "liga" 1;
+  font-optical-sizing: auto;
+  text-wrap: balance;
+}
+
+/* Tabular Monospace Scientific Telemetry */
+.tabular-telemetry {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums slashed-zero;
+}
+
+/* Compositor-budgeted primary glass surface (strictly <= 2 visible simultaneous containers) */
+.hud-glass-panel {
+  background-color: var(--surface-panel);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--border-hairline);
+  box-shadow: var(--shadow-panel);
+  contain: layout style;
+}
+
+/* Solid opaque instrument surface (zero backdrop-filter cost for popovers, tooltips, inspector, modals) */
+.hud-solid-panel {
+  background-color: var(--surface-panel-solid);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-elevated);
+}
+
+/* Subtle atmospheric museum radial depth overlay (evolves restrainedly per narrative chapter) */
+.observatory-vignette {
+  background:
+    radial-gradient(
+      ellipse 56% 62% at 54% 48%,
+      oklch(0.21 0.022 232 / 0.16) 0%,
+      oklch(0.13 0.012 246 / 0.06) 52%,
+      oklch(0.06 0.006 250 / 0.56) 100%
+    );
+  transition: background 650ms var(--ease-editorial);
+}
+
+.observatory-vignette[data-atmosphere="architectural-ivory"] {
+  background:
+    radial-gradient(
+      ellipse 58% 64% at 62% 48%,
+      oklch(0.24 0.024 78 / 0.18) 0%,
+      oklch(0.14 0.012 246 / 0.08) 54%,
+      oklch(0.06 0.006 250 / 0.62) 100%
+    );
+}
+
+.observatory-vignette[data-atmosphere="neural-amber"] {
+  background:
+    radial-gradient(
+      ellipse 54% 60% at 62% 48%,
+      oklch(0.24 0.045 80 / 0.22) 0%,
+      oklch(0.14 0.015 245 / 0.08) 54%,
+      oklch(0.06 0.006 250 / 0.62) 100%
+    );
+}
+
+.observatory-vignette[data-atmosphere="cardiac-crimson"] {
+  background:
+    radial-gradient(
+      ellipse 56% 62% at 62% 50%,
+      oklch(0.22 0.068 18 / 0.24) 0%,
+      oklch(0.13 0.018 18 / 0.08) 52%,
+      oklch(0.06 0.006 250 / 0.64) 100%
+    );
+}
+
+.observatory-vignette[data-atmosphere="molecular-violet"] {
+  background:
+    radial-gradient(
+      ellipse 58% 64% at 62% 50%,
+      oklch(0.22 0.062 292 / 0.24) 0%,
+      oklch(0.13 0.022 280 / 0.08) 54%,
+      oklch(0.06 0.006 250 / 0.64) 100%
+    );
+}
+
+.observatory-vignette[data-atmosphere="bloodstream-crimson"] {
+  background:
+    radial-gradient(
+      ellipse 60% 64% at 62% 50%,
+      oklch(0.23 0.088 18 / 0.30) 0%,
+      oklch(0.13 0.028 16 / 0.12) 52%,
+      oklch(0.05 0.008 20 / 0.68) 100%
+    );
+}
+
+.observatory-vignette[data-atmosphere="cellular-teal"] {
+  background:
+    radial-gradient(
+      ellipse 58% 64% at 62% 50%,
+      oklch(0.23 0.056 186 / 0.24) 0%,
+      oklch(0.13 0.020 198 / 0.09) 54%,
+      oklch(0.06 0.006 248 / 0.64) 100%
+    );
+}
+
+.observatory-vignette[data-atmosphere="mitochondrial-amber"] {
+  background:
+    radial-gradient(
+      ellipse 58% 64% at 62% 50%,
+      oklch(0.24 0.064 56 / 0.26) 0%,
+      oklch(0.14 0.024 46 / 0.10) 54%,
+      oklch(0.06 0.006 248 / 0.64) 100%
+    );
+}
+
+.observatory-vignette[data-atmosphere="histology-obsidian"] {
+  background:
+    radial-gradient(
+      ellipse 54% 60% at 58% 50%,
+      oklch(0.20 0.012 248 / 0.18) 0%,
+      oklch(0.12 0.008 248 / 0.06) 54%,
+      oklch(0.06 0.005 250 / 0.60) 100%
+    );
+}
+
+.hero-left-scrim {
+  background: linear-gradient(
+    90deg,
+    oklch(0.105 0.008 248 / 0.90) 0%,
+    oklch(0.105 0.008 248 / 0.62) 34%,
+    oklch(0.105 0.008 248 / 0.0) 64%
+  );
+}
+
+@media (max-width: 1023px) {
+  .hero-left-scrim {
+    background: linear-gradient(
+      180deg,
+      oklch(0.105 0.008 248 / 0.45) 0%,
+      oklch(0.105 0.008 248 / 0.12) 42%,
+      oklch(0.105 0.008 248 / 0.88) 76%,
+      oklch(0.105 0.008 248 / 0.96) 100%
+    );
+  }
+}
+
+/* Custom Hairline Scrollbars (themed from observatory palette) */
+.observatory-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: oklch(0.42 0.015 245 / 0.45) transparent;
+  overscroll-behavior: contain;
+}
+
+.observatory-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.observatory-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.observatory-scroll::-webkit-scrollbar-thumb {
+  background-color: oklch(0.45 0.015 245 / 0.42);
+  border-radius: 9999px;
+}
+
+.observatory-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: oklch(0.62 0.02 245 / 0.62);
+}
+
+/* Hide duplicate native Chromium search cancel button when custom clear button is rendered */
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+/* Optical Precision Interactive Controls (layered so Tailwind responsive display utilities like hidden/md:hidden always win!) */
+@layer components {
+  .obs-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.375rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-hairline);
+    background-color: var(--surface-control);
+    color: var(--ink-secondary);
+    font-size: var(--text-label);
+    font-weight: 500;
+    line-height: 1.2;
+    cursor: pointer;
+    touch-action: manipulation;
+    transition:
+      background-color var(--dur-instant) var(--ease-tactile),
+      border-color var(--dur-instant) var(--ease-tactile),
+      color var(--dur-instant) var(--ease-tactile),
+      transform var(--dur-instant) var(--ease-tactile);
+  }
+
+  .obs-btn:hover:not(:disabled) {
+    background-color: var(--surface-control-hover);
+    border-color: var(--border-strong);
+    color: var(--ink-primary);
+  }
+
+  .obs-btn:active:not(:disabled) {
+    transform: scale(0.98);
+  }
+
+  .obs-btn:disabled {
+    opacity: 0.38;
+    cursor: not-allowed;
+  }
+
+  .obs-btn[data-active="true"],
+  .obs-btn[aria-pressed="true"] {
+    background-color: var(--accent-bio-surface);
+    border-color: var(--accent-bio-border);
+    color: var(--accent-bio);
+  }
+
+  .obs-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--accent-bio);
+    background-color: var(--accent-bio);
+    color: var(--ink-on-accent);
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    cursor: pointer;
+    touch-action: manipulation;
+    transition:
+      background-color var(--dur-fast) var(--ease-tactile),
+      transform var(--dur-fast) var(--ease-tactile),
+      opacity var(--dur-fast) var(--ease-tactile);
+  }
+
+  .obs-btn-primary:hover:not(:disabled) {
+    opacity: 0.92;
+    transform: translateY(-1px);
+  }
+
+  .obs-btn-primary:active:not(:disabled) {
+    transform: translateY(0);
+  }
+
+  .obs-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--border-strong);
+    background-color: var(--surface-panel);
+    color: var(--ink-primary);
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    touch-action: manipulation;
+    transition:
+      background-color var(--dur-fast) var(--ease-tactile),
+      border-color var(--dur-fast) var(--ease-tactile),
+      transform var(--dur-fast) var(--ease-tactile);
+  }
+
+  .obs-btn-secondary:hover:not(:disabled) {
+    background-color: var(--surface-control-hover);
+    border-color: var(--ink-secondary);
+    transform: translateY(-1px);
+  }
+}
+
+/* Precision Range Sliders (custom hairline track, zero clunky browser defaults) */
+input[type="range"].human-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 18px;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].human-range::-webkit-slider-runnable-track {
+  height: 2px;
+  border-radius: 9999px;
+  background: oklch(0.95 0.005 245 / 0.18);
+}
+
+input[type="range"].human-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  margin-top: -5px;
+  border-radius: 9999px;
+  background: var(--accent-bio);
+  border: 2px solid var(--surface-panel-solid);
+  transition: transform var(--dur-instant) var(--ease-tactile);
+}
+
+input[type="range"].human-range:hover::-webkit-slider-thumb {
+  transform: scale(1.18);
+}
+
+input[type="range"].human-range::-moz-range-track {
+  height: 2px;
+  border-radius: 9999px;
+  background: oklch(0.95 0.005 245 / 0.18);
+}
+
+input[type="range"].human-range::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background: var(--accent-bio);
+  border: 2px solid var(--surface-panel-solid);
+}
+
+/* Native select dark styling (Windows safe) */
+select.obs-select {
+  background-color: var(--surface-panel-solid);
+  color: var(--ink-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+select.obs-select option {
+  background-color: var(--surface-panel-solid);
+  color: var(--ink-primary);
+}
+
+/* High-visibility keyboard focus ring */
+:focus-visible {
+  outline: 2px solid var(--border-focus);
+  outline-offset: 2px;
+}
+
+/* Skip link for keyboard-first accessibility */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 1rem;
+  z-index: var(--z-modal);
+  padding: 0.625rem 1rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--accent-bio);
+  color: var(--ink-on-accent);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 0.75rem;
+}
+
+/* Native HTML <dialog> modal styling + scroll containment */
+html:has(dialog[open]:modal) {
+  overflow: hidden;
+}
+
+dialog.human-dialog {
+  margin: auto;
+  background-color: var(--surface-panel-solid);
+  color: var(--ink-primary);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 0;
+  max-width: min(940px, 94vw);
+  max-height: 86dvh;
+  width: 100%;
+  box-shadow: var(--shadow-elevated);
+  overscroll-behavior: contain;
+  z-index: var(--z-modal);
+}
+
+dialog.human-dialog::backdrop {
+  background-color: oklch(0.05 0.005 248 / 0.78);
+}
+
+/* Subtle Hero scroll hairline cue */
+@keyframes heroScrollPulse {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  35% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateY(220%);
+    opacity: 0;
+  }
+}
+
+.hero-scroll-line {
+  animation: heroScrollPulse 2.4s var(--ease-editorial) infinite;
+}
+
+/* Touch hit-target expansion on coarse pointers & narrow mobile viewports */
+@media (pointer: coarse), (max-width: 767px) {
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Light behind the specimen, independent of the optical seam in front. */
+#anatomy-viewport {
+  --field-hue: 212;
+  --axis: 54% 41%;
+  --seam-light: oklch(29% .05 var(--field-hue));
+  background-image: radial-gradient(ellipse 54% 76% at var(--axis),
+    oklch(32% .059 var(--field-hue)), oklch(19% .032 var(--field-hue)) 48%, transparent 94%);
+}
+#anatomy-viewport[data-journey=true] { --axis: 67% 38%; }
+#anatomy-viewport[data-field=architectural-ivory] { --field-hue: 258; }
+#anatomy-viewport[data-field=neural-amber],
+#anatomy-viewport[data-field=mitochondrial-amber] { --field-hue: 63; }
+#anatomy-viewport[data-field=cardiac-crimson] { --field-hue: 15; }
+#anatomy-viewport[data-field=bloodstream-crimson] { --field-hue: 352; }
+#anatomy-viewport[data-field=cellular-teal] { --field-hue: 177; }
+#anatomy-viewport[data-field=molecular-violet] { --field-hue: 289; }
+.hero-copy { width: min(44vw, 45rem); }
+.hero-name, .hero-title { display: block; }
+.hero-name {
+  font-size: min(10.3vw, 17vh, 11rem);
+  line-height: 1;
+  letter-spacing: -.064em;
+  margin-left: -.035em;
+}
+.hero-title {
+  font: 500 clamp(.85rem,1.26vw,1.42rem)/1.5 var(--font-sans);
+  letter-spacing: .35em;
+  color: var(--accent-bio);
+  margin-top: .85rem;
+}
+.hero-data { margin-top: 1.65rem; }
+.hero-data button { min-height: 34px; font-size: .78rem; }
+[data-testid=journey-chapter-rail] button { min-height: 32px; }
+@media(max-width:1023px) {
+  #anatomy-viewport[data-journey=true] { --axis: 50% 32%; background-size: 150% 100%; background-position: center; }
+  .hero-column { justify-content: center; padding: 0 14px 1vh; }
+  .hero-copy { width: min(100%, 31rem); text-align: center; }
+  .hero-name { font-size: min(18vw, 9svh); }
+  .hero-title { margin-top: .5rem; font-size: .77rem; letter-spacing: .28em; }
+  .hero-actions, .hero-data { justify-content: center; gap: .5rem; }
+  .hero-actions button { padding-inline: .65rem; font-size: .83rem; gap: .35rem; }
+  .hero-data { margin-top: 1rem; }
+  .hero-data button { min-height: 40px; }
+  [data-testid=journey-chapter-rail] { padding: 2px; gap: 0; }
+  [data-testid=journey-chapter-rail] ol, [data-testid=journey-chapter-rail] ul { flex: 1; justify-content: space-evenly; gap: 0; }
+  [data-testid=journey-chapter-rail] button { padding: 0; min-width: min(9.35vw,44px); min-height: 38px; justify-content: center; gap: .25rem; }
+  [data-testid=narrative-chapter-card] { max-height: 42svh; overflow-y: auto; overscroll-behavior: contain; }
+}
+@media(max-width:1023px) and (max-height:740px) {
+  .hero-actions { margin-top: 1rem; }
+}
+@media(max-width:375px) {
+  .hero-actions svg { display: none; }
+}
+
+[data-testid=hover-tooltip] { max-width: calc(100vw - 32px); overflow-wrap: anywhere; }
+[data-testid=physiology-phase-pct], [data-testid=cardiac-phase-pct] {
+  color: var(--ink-primary) !important;
+  font-size: .82rem;
+  font-variant-numeric: tabular-nums;
+}
+[data-testid=micro-representation-badge] { font-size: .8rem; line-height: 1.45; }
+[data-testid^=micro-dest-][aria-pressed=true] { box-shadow: inset 3px 0 var(--ink-primary); }
+[data-testid=anatomy-search-results] [role=option] { min-height: 44px; }
+@media(prefers-reduced-motion:no-preference) {
+  @keyframes reveal-detail {
+    from { opacity: .6; transform: translateY(4px); }
+    to { opacity: 1; transform: none; }
+  }
+  [data-testid=inspector-common-name], [data-testid=hover-tooltip-dwell],
+  [data-testid=anatomy-search-results], .learn-feedback, .learn-question {
+    animation: reveal-detail .17s ease-out;
+  }
+}
+@media(max-width:430px) {
+  header:has([data-testid=compact-mode-select]) {
+    padding-inline: 6px;
+    gap: 3px;
+  }
+  [data-testid=brand-home-btn] .font-editorial { font-size: .92rem; letter-spacing: .08em; }
+  [data-testid=compact-mode-select] { width: clamp(88px, 29vw, 122px); }
+  [data-testid=mobile-nav-learning] { flex: none; }
+}
+
+/* Keep orientation and selection visible without adding another control rail. */
+[aria-label="Primary Observatory Navigation"] button {
+  min-height: 36px;
+  font-size: .84rem;
+}
+[aria-label="Primary Observatory Navigation"] [aria-current=page] {
+  box-shadow: inset 0 -2px var(--accent-bio);
+}
+[aria-label="Primary Observatory Navigation"] button:hover,
+[data-testid=system-layer-dock] button:hover:not(:disabled) {
+  background-color: var(--surface-control-hover) !important;
+}
+[data-testid=anatomy-search-results] [role=option] {
+  font-size: .875rem;
+  line-height: 1.35;
+  scroll-margin-block: 5px;
+}
+[data-testid=anatomy-search-results] [aria-selected=true],
+[role=listbox] [id^=palette-option-][aria-selected=true] {
+  box-shadow: inset 3px 0 var(--accent-bio);
+}
+[data-testid=anatomy-search-input]::-webkit-search-cancel-button { display:none; }
+.hero-data button { padding-inline: .8rem; font-size: .84rem; }
+.hero-data button[aria-pressed=true] { box-shadow: inset 0 0 0 1px var(--accent-bio-border); }
+.hero-data .tabular-telemetry { color: var(--ink-secondary); }
+@media(min-width:1024px) {
+  .hero-title { display: flex; align-items: center; gap: 1rem; }
+  .hero-title::before { content: ""; width: 3rem; height: 1px; background: var(--accent-neural); }
+  .hero-data { gap: 1rem; }
+  .hero-data button { min-height: 38px; }
+}
+@media(max-width:639px) {
+  .hero-data { flex-direction: column; }
+  .hero-data button { min-height: 44px; }
+}
+
+.intro-guide {
+  margin-block: 1.55rem 1.1rem;
+  max-width: 26rem;
+  color: var(--ink-primary);
+}
+.intro-guide p { margin: .38rem 0 0; font-size: clamp(1rem, 1.17vw, 1.15rem); line-height: 1.48; }
+.intro-guide .tabular-telemetry { font-size: .76rem; color: var(--accent-neural); }
+.guide-actions, .intro-guide button { display: flex; align-items: center; }
+.guide-actions { gap: 1.25rem; }
+.intro-guide button { gap: .4rem; min-height: 42px; font-size: .91rem; color: var(--accent-bio); }
+.guide-actions button:last-child { color: var(--ink-secondary); }
+.intro-guide button:hover { text-decoration: underline; text-underline-offset: .25em; }
+@media (max-width: 1023px) {
+  .hero-column { padding-bottom: 0; }
+  .hero-title { margin-top: .25rem; }
+  .intro-guide { margin: .45rem auto .15rem; }
+  .intro-guide p { font-size: .92rem; line-height: 1.32; margin-top: .18rem; text-wrap: balance; }
+  .guide-actions { justify-content: center; gap: .9rem; }
+  .intro-guide button { margin-inline: auto; font-size: .85rem; min-height: 40px; }
+  .guide-actions button { margin-inline: 0; }
+  .hero-data .tabular-telemetry { display: none; }
+  .hero-data { margin-top: .4rem; }
+}
+@media (max-width: 1023px) and (max-height: 740px) {
+  .hero-actions { margin-top: .25rem; }
+  .hero-copy { max-height: calc(100svh - 164px); overflow-y: auto; }
+  .hero-title { margin-top: .1rem; }
+  .hero-name { font-size: min(12vw, 6svh); }
+  .intro-guide { margin-block: .2rem; }
+}

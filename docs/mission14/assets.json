@@ -1,0 +1,901 @@
+{
+  "origin": "https://human.test",
+  "fileCount": 126,
+  "totalBytes": 65962991,
+  "largestFile": {
+    "path": "data/anatomy-database.json",
+    "bytes": 6447635,
+    "sha256": "2e65d1441d21594c53819e7da92b4ab97d25058e6549c16aa7d0bef3930624fa"
+  },
+  "files": [
+    {
+      "path": "404.html",
+      "bytes": 761,
+      "sha256": "5ec4a895b1d0752bd4b6c36f35bb3201979c84e4de0970a02dc5b4ab4a424fc5"
+    },
+    {
+      "path": "_headers",
+      "bytes": 1017,
+      "sha256": "810ec35041fa9d86d31d8abd88141ab9cfffffe1c1276aaf22542f0e7965ff70"
+    },
+    {
+      "path": "assets/AlveolusScene-OS95Kump.js",
+      "bytes": 3882,
+      "sha256": "2b9f27dd359cc7ab4a5a38d17a022a5e46fd8c92dead4da91ea5e0ac8b84504b"
+    },
+    {
+      "path": "assets/CardiacControlPanel-CpWuVSwM.js",
+      "bytes": 19479,
+      "sha256": "9c840f94f3e5bd390d8e8f156271bcd856211ddf665f96f7d3bcf0da794baac5"
+    },
+    {
+      "path": "assets/CinematicJourney-CD64ZqeP.js",
+      "bytes": 46465,
+      "sha256": "2152a129ff6c29357f6761e3bab7a30b11190df8a9e6995bc110cd4ed38997ba"
+    },
+    {
+      "path": "assets/CirculationOverlay-CEr1bNrt.js",
+      "bytes": 3165,
+      "sha256": "f55f3e5f220d2b673d1162c2a104500af903b7608ae94cc0e294108824b4e3ae"
+    },
+    {
+      "path": "assets/DigestiveOverlay-Ej7eGxCd.js",
+      "bytes": 3162,
+      "sha256": "99fac2bbbd446eb0d262355a6ac67f5903c9ca2f2a46c1da28dd4e7a7325472c"
+    },
+    {
+      "path": "assets/EndocrineOverlay-BXHlLBkX.js",
+      "bytes": 2955,
+      "sha256": "cc15e2598bc0fec94f422d29617dd3732dc9ecc01d04eeae6319e8042f85361a"
+    },
+    {
+      "path": "assets/HumanLearn-CnP7JF9J.js",
+      "bytes": 80632,
+      "sha256": "494ec17dce8363eef360119e52c9fd5d8b70bd995e80b37d55a40addfcbf6d9f"
+    },
+    {
+      "path": "assets/HumanLearn-DEhnJdF8.css",
+      "bytes": 8878,
+      "sha256": "2e3fd0339495916f888f2504bc2c7660900775260f66094e1223a75069f847d6"
+    },
+    {
+      "path": "assets/MicroControlPanel-DBV4lbbi.js",
+      "bytes": 27946,
+      "sha256": "726535b639bd7153785c8db5fd7e3466bc42f65bae5a698d34dcc7ffe63b1797"
+    },
+    {
+      "path": "assets/MicroscopicStage-Bu7AbL_b.js",
+      "bytes": 25416,
+      "sha256": "174a70e5fdde16d5c703bde102768780540c657f046f62c29537ed7ec02b5c60"
+    },
+    {
+      "path": "assets/Modals-BPSuq7HV.js",
+      "bytes": 21189,
+      "sha256": "8c6084157f1a5a743254d5c0bf3a9ff99432908309e3a129b9e715c9aea8ca18"
+    },
+    {
+      "path": "assets/MolecularStage-BfQyhz89.js",
+      "bytes": 10389,
+      "sha256": "14f27d0286a06d52c57dd6820957af8322c25f7c3af116a4f9e3ac7a89b3044c"
+    },
+    {
+      "path": "assets/MuscularOverlay-BfcXa_Oy.js",
+      "bytes": 2386,
+      "sha256": "9b9282ceb7a02c545d1b56fcd576169a70bbfb6fe8d22ece7a62839cd2bb767c"
+    },
+    {
+      "path": "assets/NephronScene-X9yI25Mp.js",
+      "bytes": 3207,
+      "sha256": "9f2e445701f4215a33691726eafaa683342c7b13b94ea41211442013c36a8312"
+    },
+    {
+      "path": "assets/NeuralOverlay-D_ED9jcD.js",
+      "bytes": 2258,
+      "sha256": "0935c0f7ce4af81c775efdcb9b3ee1c55463efe795a1f492e21ab894475493c4"
+    },
+    {
+      "path": "assets/NeuronSynapseScene-BZqr-sjm.js",
+      "bytes": 5790,
+      "sha256": "37231858dc55726823561ca533c56c0f2dc4f333cfa01ebb1985f5e50ffef699"
+    },
+    {
+      "path": "assets/PhysiologyOverlayStage-PibWe84A.js",
+      "bytes": 2772,
+      "sha256": "21f5635d4a252bea04be312ef5be15aabff7358d4eb33cbadee068ee651998b0"
+    },
+    {
+      "path": "assets/PhysiologyStudioPanel-BCmtZw8q.js",
+      "bytes": 35495,
+      "sha256": "e14e46a876a99dd4af768a7aca738b6e40101c5a7bc97b00f7c2f1cfdce4585b"
+    },
+    {
+      "path": "assets/ReadingLevelDetails-D8ZTaAM1.js",
+      "bytes": 11569,
+      "sha256": "a5747853972dfe4fe7302998922474b677a9e6d62cbbffc230c39d8fc8e2951a"
+    },
+    {
+      "path": "assets/RenalOverlay-BXOL5zWp.js",
+      "bytes": 3420,
+      "sha256": "47926cbe1fb1856f3c84e75e9e2c2935d302bb04a921dac002b7a2969628799d"
+    },
+    {
+      "path": "assets/ReproductiveOverlay-gmAxwyy_.js",
+      "bytes": 3361,
+      "sha256": "87aee66234afe5ee0f2f6e413e3329e4c42250f25a2bad85d3398fcbdce4c055"
+    },
+    {
+      "path": "assets/RespiratoryOverlay-Pkc0i5iC.js",
+      "bytes": 3725,
+      "sha256": "e5751ce2b56772bf625a5b62af8ded631e91c7940e15799ff536105ea5ec022b"
+    },
+    {
+      "path": "assets/SarcomereScene-CV7wwZ1i.js",
+      "bytes": 3495,
+      "sha256": "15a571fa8b72b552c1036601f9e6d4a5485a146f2d147cc2a1277a659680609a"
+    },
+    {
+      "path": "assets/SearchPalette-BY4Od0ZC.js",
+      "bytes": 6883,
+      "sha256": "a2dac35869371af315989cd3d50e5145ce9120b2916cd0a32672b4051c4284e2"
+    },
+    {
+      "path": "assets/VillusScene-D6fMnBF8.js",
+      "bytes": 2986,
+      "sha256": "845cf17789f59a11b2c4af6d078801c7abc3c45b39185911ef80707f7490cc55"
+    },
+    {
+      "path": "assets/arrow-down-DDhfzMRi.js",
+      "bytes": 199,
+      "sha256": "bce3a55c5bc347bfffeb0697f119f6afd67046beaa51e1777943c335ec2f3511"
+    },
+    {
+      "path": "assets/atkinson-hyperlegible-next-latin-ext-wght-italic-Cigfgs4r.woff2",
+      "bytes": 20132,
+      "sha256": "c0c8da569118e5b2c17032c4f1d0e293271e478fb50d869aefd08fcffdf2042b"
+    },
+    {
+      "path": "assets/atkinson-hyperlegible-next-latin-ext-wght-normal-C6vrW8VD.woff2",
+      "bytes": 19092,
+      "sha256": "7dae0c6c66af1aec82e096186aeb1f0e6fa36ab8061ed65422f2b7daf4dd93f3"
+    },
+    {
+      "path": "assets/atkinson-hyperlegible-next-latin-wght-italic-DC5MiAaX.woff2",
+      "bytes": 37644,
+      "sha256": "4a5037bfaf6680f40147407407ec09fa42925774bde809a579283d27f9f08106"
+    },
+    {
+      "path": "assets/atkinson-hyperlegible-next-latin-wght-normal-BcXVPD7q.woff2",
+      "bytes": 33996,
+      "sha256": "18b2a1a39a2fa298b0ba5390aca68462669826c90925656f1c1f6796e0e1bbaf"
+    },
+    {
+      "path": "assets/bodoni-moda-latin-ext-standard-italic-QSGu6YSm.woff2",
+      "bytes": 28196,
+      "sha256": "4800c2afa7e500da381b6a23fcc843060284f092575b58410068b3598c1bdc7e"
+    },
+    {
+      "path": "assets/bodoni-moda-latin-ext-standard-normal-CoJBavOu.woff2",
+      "bytes": 25020,
+      "sha256": "f156e4a7cef0928383fe259021b1f1d715a88d593565d0fc824704e54d07f6fd"
+    },
+    {
+      "path": "assets/bodoni-moda-latin-standard-italic-BCRrlh7t.woff2",
+      "bytes": 53756,
+      "sha256": "b737328c13b92784ee78d99e62e3bcc38eeef0f2dba41d107637b3acea46781f"
+    },
+    {
+      "path": "assets/bodoni-moda-latin-standard-normal-X2BzlAjV.woff2",
+      "bytes": 46260,
+      "sha256": "c032219ef636f7b4932f7d1dc91bdab602c970f090770b546bea4effaab3463c"
+    },
+    {
+      "path": "assets/bodoni-moda-math-standard-italic-CGdm0Lr_.woff2",
+      "bytes": 46620,
+      "sha256": "dc852c92fd207c9a2a92971caba2849bf96d6d8d7aa35b2c0d1c3015633ebee9"
+    },
+    {
+      "path": "assets/bodoni-moda-math-standard-normal-CbZAXtrh.woff2",
+      "bytes": 39156,
+      "sha256": "ddba751f560c13f0e7f9c5296c7a6d1ca96f38005ab62e0fedd791880e83235a"
+    },
+    {
+      "path": "assets/bodoni-moda-symbols-standard-italic-cRdvdvM-.woff2",
+      "bytes": 32488,
+      "sha256": "9a37caee29b1fc8ec41f25317bd0322d01e7e1dc7c90fa615e0a49a1bb1eade9"
+    },
+    {
+      "path": "assets/bodoni-moda-symbols-standard-normal-d21etpfE.woff2",
+      "bytes": 26044,
+      "sha256": "8aabdfd3a1121d248beefa3b64d2a7104759a21d7125b82030ddfe959a6a9794"
+    },
+    {
+      "path": "assets/geist-mono-cyrillic-ext-wght-normal-X_5orZeX.woff2",
+      "bytes": 6176,
+      "sha256": "cd8800999070b729e1cc0bf7a48da6c3ac096a044251171b9a7574b56d96d4b4"
+    },
+    {
+      "path": "assets/geist-mono-cyrillic-wght-normal-DiZS0aHC.woff2",
+      "bytes": 12940,
+      "sha256": "4866787fc952dbdbd591d6923d67bc21c2d894b93f34ab69d0cdf25d47bfb2df"
+    },
+    {
+      "path": "assets/geist-mono-latin-ext-wght-normal-Bwz-egvJ.woff2",
+      "bytes": 14696,
+      "sha256": "1a189eb997c3e2ece68373e387afaec9e8617424186c4b1ab3cff7c54ba6223b"
+    },
+    {
+      "path": "assets/geist-mono-latin-wght-normal-XN7g48iV.woff2",
+      "bytes": 23128,
+      "sha256": "684ad5b531f81d43c1e8c7038262d5db7cdc1f68006e04d6c7769efa8d33c8cc"
+    },
+    {
+      "path": "assets/geist-mono-symbols2-wght-normal-CO5SzqOn.woff2",
+      "bytes": 5812,
+      "sha256": "5bb66d8319ba1602bb2eb67dce8d79c2b4687be8ce183a0574433e949b3c60ad"
+    },
+    {
+      "path": "assets/geist-mono-vietnamese-wght-normal-DadHysG0.woff2",
+      "bytes": 7696,
+      "sha256": "d39b60889a94a527a7f73c7988a2d6efb6c081614aef683b0b386c02d74c2175"
+    },
+    {
+      "path": "assets/index-BjikJ6yb.css",
+      "bytes": 59475,
+      "sha256": "ef6b6465a3293d1e756e2f6c38632e1ecdd95cbb0579d9c8367227fc697953cf"
+    },
+    {
+      "path": "assets/index-JOQDOSVn.js",
+      "bytes": 523671,
+      "sha256": "d5a046c9fbea5b413bf99476cd42962b8808a6e5757af61c03b826c13c1677e4"
+    },
+    {
+      "path": "assets/layout-fetched-BWs9RNeW.js",
+      "bytes": 124,
+      "sha256": "c63b894f3808127ac8f514ddaed12fcafbd8834fa7caff5e1e47f43a0ed1af33"
+    },
+    {
+      "path": "assets/models/atlas/atlas-cardiovascular-arteries.glb",
+      "bytes": 2757180,
+      "sha256": "a282cd503187ca81e82c486346d7438835649af70741c9508ff2f354c2028d8e",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-cardiovascular-heart-female.glb",
+      "bytes": 219740,
+      "sha256": "b01b20913e159917558da16d2f2e670b1b5b4d79e4f8a981ee7f0f12aa53ebec",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-cardiovascular-heart.glb",
+      "bytes": 326428,
+      "sha256": "cb236e01b0d9f895c8487b0fc770b4edded60f5abbbc4b657d2efcc7b20f5b70",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-cardiovascular-veins.glb",
+      "bytes": 1828828,
+      "sha256": "7131c19e8e66fadb170ea185433b721f95ccf92a4d22cd6edaa8e09b94b1b0b0",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-cardiovascular-vessels-female.glb",
+      "bytes": 1232632,
+      "sha256": "3b032ebfdb5a2606ee95c3d9b4314c049232354827ef0cf96cbbd10254e44d13",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-digestive-female.glb",
+      "bytes": 1290700,
+      "sha256": "777f50240c5590b4d0728f4fcab0e50c9a91f9a401c6d759ed115dbb18b8bdc4",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-digestive.glb",
+      "bytes": 876900,
+      "sha256": "399c55f74c2eea10d78329ba6a232bf86003db48b43d5178017ff495ca0f870f",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-endocrine.glb",
+      "bytes": 33956,
+      "sha256": "17328d5b967d16ee0941d3406f916450967b304b835bf8e99a9d76cb99a01f32",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-integumentary-female.glb",
+      "bytes": 915616,
+      "sha256": "0029214bb2b91fe30298ad37814c2bb0fef1be378acd8ce5b35f28d196391358",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-integumentary.glb",
+      "bytes": 703912,
+      "sha256": "864f874b3bdd712f42db0b34be792fdceb55df51b390ae4e05d39f5bcee8e082",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-lymphatic-immune-female.glb",
+      "bytes": 256804,
+      "sha256": "c4f81d24887d20bef2a4506a1b01548cc3e4ddbe5cd1fc030c189522fd6058bf",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-lymphatic-immune.glb",
+      "bytes": 26184,
+      "sha256": "86154ba0756f604e9079e6023316b2e110c0ef826309255c9cdfaeb24cb5a638",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-mammary-female.glb",
+      "bytes": 621496,
+      "sha256": "4297c7726fbffdd0e96b19e504269e27c9a465dca53c189f1e88642b8508747e",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-muscular-female.glb",
+      "bytes": 522464,
+      "sha256": "0e9ad2721f55b818e5fb0e0d275c5a6c8d8ee3570a93111bfdee0dc343600e02",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-muscular.glb",
+      "bytes": 4410852,
+      "sha256": "c3e7e944abbe2f1de6f39aace5a089e4e1fa73b5d546c95f9e2571699bdc31cc",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-nervous-female.glb",
+      "bytes": 1740772,
+      "sha256": "1cc70ff90917203bc3621bf0b64240925dea3f0688928735c759108cc7d45bd6",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-nervous.glb",
+      "bytes": 1494788,
+      "sha256": "3856bc57ae10887d9f51edbd2aabcdf0785794707f122e1eb51866a55870d69a",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-reproductive-female.glb",
+      "bytes": 407104,
+      "sha256": "f19ea37ccf9c63c5988cf049bbd1023d9e4a0e81351ac8b4a0fd0c1ecb12934d",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-reproductive-male.glb",
+      "bytes": 74056,
+      "sha256": "fadd063fcf1cc4f61fcb0168b3c0fbb682497c86e28a01f4996155c288a10b76",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-respiratory-female.glb",
+      "bytes": 1443364,
+      "sha256": "a6850158e39730641514d893e843abea4188c45b0584a2ba0f37b7392cf66083",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-respiratory.glb",
+      "bytes": 450948,
+      "sha256": "2382e2f6981f8d95989376cd43968d04e881fb65279dc999074b76a909f3f25d",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-sensory-female.glb",
+      "bytes": 770396,
+      "sha256": "18cd3c7c27b20b965088a63a66e9ce61034d981305eef84a7f7ce7d95bf47c34",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-sensory.glb",
+      "bytes": 741756,
+      "sha256": "638d2eb9ab7f5a8dbcafd5525536808a83e19d0757192c1284a08379cd9d94e5",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-skeletal-female.glb",
+      "bytes": 2763540,
+      "sha256": "8333aece0e87dbbc428021c4c3c47ba335dd16a731efc2284c9f2e3dcf885e9a",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-skeletal.glb",
+      "bytes": 2811936,
+      "sha256": "12df6cff7a0c984b4184cee52f09a93ba8f75efab00d0e7f5ae9229ee8e67b1f",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-urinary-female.glb",
+      "bytes": 516800,
+      "sha256": "2ea11e028c074c1d118185099c6f666bdf32bbf20797dcd4ea58bead76bfb954",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/atlas/atlas-urinary.glb",
+      "bytes": 46676,
+      "sha256": "aef7010f37e0f40ca868b128d32459ce74971a7955a0081efe1b9a5faa9241f7",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/molecular/molecular-hemoglobin-2dn1.glb",
+      "bytes": 583456,
+      "sha256": "41e9a85a658feaeda18fcc80cc4c8af386a10b2a1004b4e05753e5004b0a7a98",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/bp3d-dental-arch-male.glb",
+      "bytes": 352572,
+      "sha256": "dfd57c7bcd9cc2cecf3b6c6243ed4557544a53d1c086b4efb1d9b597257d6a76",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/du-lower-limb-female.glb",
+      "bytes": 5864208,
+      "sha256": "77ecd155f8c55af99617a8a3774f09af74eea426ebb0fc816a07e93257ee97f5",
+      "gltfExtensions": [
+        "EXT_meshopt_compression"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/hra-brain-male.glb",
+      "bytes": 2514052,
+      "sha256": "3d88f59101ce22dad0e45d2f4102cbc64a0fb2b051dc6d725394b93965801ee5",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/hra-ear-bony-labyrinth-left.glb",
+      "bytes": 1538844,
+      "sha256": "727dcb9729b0b26e882af74703cd8c5576e053b0cd63d882e209f674aea321c8",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/hra-ear-bony-labyrinth-right.glb",
+      "bytes": 1482820,
+      "sha256": "40987eaa92bdbcca16338795fe72aa101f76365ed9d00bd0e8764ba4b2c2f93a",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/hra-eye-left-female.glb",
+      "bytes": 395200,
+      "sha256": "6bf8dea2e0254aec4f5e607b1f988b3191bb0e4dc9834fe3a9359553aafa00df",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/hra-eye-left-male.glb",
+      "bytes": 512400,
+      "sha256": "ac70540809c3834e8dab6851143b423c5b04e90dc25248b2d4c42d4bcb496208",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/hra-eye-right-female.glb",
+      "bytes": 390448,
+      "sha256": "7b7fbb475a10800564fd1876fbbf44f628c3cbbaa6d94557570797f67d9bcf8d",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/hra-eye-right-male.glb",
+      "bytes": 384680,
+      "sha256": "82025d5d0a5bb6bf59bdde272517491e2b04459a9dcd7aafde0ccd5d163965cb",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/hra-heart-female.glb",
+      "bytes": 563512,
+      "sha256": "14ac146474d0326b2edec5434116633e22f3384aa8e93832d01915ea8cee1f9d",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/hra-heart-male.glb",
+      "bytes": 706688,
+      "sha256": "cc9c2da03c36c5014902f1fbc252f59cbd5b973e5481b4f58bf0dc3a1dbfe566",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/hra-kidney-left-female.glb",
+      "bytes": 223100,
+      "sha256": "5ca94a93ad1f3357b85c7ffb95108bb8189614bd55b160873c725b3afba6a65f",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/hra-kidney-left-male.glb",
+      "bytes": 448952,
+      "sha256": "0a913ec2105b24e548eeef00ec5969966c21296d948db4962f44ff16c6e2da18",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/hra-kidney-right-female.glb",
+      "bytes": 207248,
+      "sha256": "b9e5b499126f8f5335703de82a1952e6a84f9e7e67c4fef92de6b62070e3f51e",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/hra-kidney-right-male.glb",
+      "bytes": 230500,
+      "sha256": "e40c77cedadc1d49964ae5492d2ae03670f26078a43dcda789169ece17ac923e",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/hra-liver-biliary-female.glb",
+      "bytes": 773216,
+      "sha256": "7f44460cc9861239d1b20d0ffc7e1f58329454d28b8ab02c52fdb13428544d17",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/hra-lung-male.glb",
+      "bytes": 1088696,
+      "sha256": "57c67c92d9d8fe8b45cc92e390176469fdae81c4d2424da136855fa389f4b32c",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/hra-lymph-node-male.glb",
+      "bytes": 486448,
+      "sha256": "9896ffaf8bb5a8b5232a630fbbe0b8524d51f7372ff34ad38e4fc47d8433a596",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/hra-mammary-female.glb",
+      "bytes": 1253364,
+      "sha256": "cf359a4868017dae4f61b85e11fe923b2443ef726d56f2b848953f8bc8fac89c",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/hra-pelvis-reproductive-female.glb",
+      "bytes": 920540,
+      "sha256": "8963feb0e89e875e9149241bf61f64d6689584c065815af291078e3de636cf85",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/hra-placenta-female.glb",
+      "bytes": 498976,
+      "sha256": "c57844751721c2846d59a7c9b551eaa0e3034902bb6d0e0d22dbadf6d2231a41",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/hra-prostate-pelvis-male.glb",
+      "bytes": 770512,
+      "sha256": "79388ffedd89eddd456523d29ed8b11111af570d8f1e6800812386ab24ea8ecc",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/hra-uterus-female.glb",
+      "bytes": 239140,
+      "sha256": "7894a5714300bfbc3936f6a7e7d23519fcd55d566acb39f849c2cd4662a3a299",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/models/organs/spl-ear-middle-inner-right.LICENSE.txt",
+      "bytes": 6206,
+      "sha256": "488ffe200d245f72749f9e5e7dfc36a17cbdc7ad174262630f1d5e5806f607ba"
+    },
+    {
+      "path": "assets/models/organs/spl-ear-middle-inner-right.glb",
+      "bytes": 2315476,
+      "sha256": "8a1ed12ef122f2304d38122d8838dc88f8b92691bd7a480f8cadabb7d7e35fcc",
+      "gltfExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 0
+    },
+    {
+      "path": "assets/nocturne-room-256.rgba16f.gz",
+      "bytes": 1089291,
+      "sha256": "5bb314cf79733d11c4765e372d9a0dc28cb8cd231830d8b3fe5bd5b3a5e8e6b2"
+    },
+    {
+      "path": "assets/play-49jSy04B.js",
+      "bytes": 414,
+      "sha256": "008c4e3b5b337264d73ddfedc91fa975052f3f272ba44172a01769d07680602c"
+    },
+    {
+      "path": "assets/tissue/hpa-cardiac-myocardium-longitudinal.jpg",
+      "bytes": 141601,
+      "sha256": "d23fc138748197427f0c22c90397c9925ae92cfc925e5302292eb1124518a664"
+    },
+    {
+      "path": "assets/tissue/hpa-cardiac-myocardium-tnni3.jpg",
+      "bytes": 315998,
+      "sha256": "644ea7f6b2dd093d20afca4cae7fffc5c41bdf047a5eb6b78de769b92adfbc5b"
+    },
+    {
+      "path": "assets/vendor-geometry-d3_3OSkV.js",
+      "bytes": 122424,
+      "sha256": "c7aff427231e5cc13669fcb268a6c1d50978eb3c546456e241c87adaed01cac5"
+    },
+    {
+      "path": "assets/vendor-motion-Dldrl8mZ.js",
+      "bytes": 167547,
+      "sha256": "66e62753820fd0924e2f9da28239b3ee0f2b59f997bb80db19f789627079c442"
+    },
+    {
+      "path": "assets/vendor-rendering-CQ1uP9J6.js",
+      "bytes": 391604,
+      "sha256": "e7df4e42bda94abd6f359af6dd2acf2cc4d76581e32b70b2a8d7115914bd9ef0"
+    },
+    {
+      "path": "assets/vendor-schema-CvIQ4s52.js",
+      "bytes": 95425,
+      "sha256": "a062b3bb7086da78c75b7c744c62c94e23d0d3d592aa7a85f1af2fc3b10b6fbf"
+    },
+    {
+      "path": "assets/vendor-three-Dlsari0D.js",
+      "bytes": 753032,
+      "sha256": "384c0e7c82f0ddecac2fe8195807f0772d67b12a3968b323969d82983a824839"
+    },
+    {
+      "path": "brand/favicon.svg",
+      "bytes": 356,
+      "sha256": "75ac845a7d009a5c30ba936dbb054831b2046cafbabc9aba3dd4894d063a55d8"
+    },
+    {
+      "path": "brand/primary.svg",
+      "bytes": 535,
+      "sha256": "d0da326c836222ecb88b453aa51b7032968f5edc073f0c4c860bb3f34e8bcaae"
+    },
+    {
+      "path": "brand/social.png",
+      "bytes": 235996,
+      "sha256": "7f47107c8eeef07f8a683535b9aa202b251eca37e79d8e9abe8cbddc411ca4eb"
+    },
+    {
+      "path": "brand/symbol.svg",
+      "bytes": 303,
+      "sha256": "2d599627942d57f1a0349f87fdf298cc435aac79533e5c66d8896575f31c33a6"
+    },
+    {
+      "path": "data/anatomy-audit.json",
+      "bytes": 3231,
+      "sha256": "08df863f69b97481a1e5a3bc1bd72c2379b9a1555efd09af6bf2b54f77e1008b"
+    },
+    {
+      "path": "data/anatomy-coverage.json",
+      "bytes": 26819,
+      "sha256": "c5285470632d9736a66fe55d49ac4819ff8eadd5581fefca2a5f18d119146fed"
+    },
+    {
+      "path": "data/anatomy-database.json",
+      "bytes": 6447635,
+      "sha256": "2e65d1441d21594c53819e7da92b4ab97d25058e6549c16aa7d0bef3930624fa"
+    },
+    {
+      "path": "data/asset-manifest.json",
+      "bytes": 67137,
+      "sha256": "cd5cf52ba0fc1c9f51b1f523f78f7ad8b09a316748af62cf514bbada4e00f338"
+    },
+    {
+      "path": "data/molecules/1bna.json",
+      "bytes": 31755,
+      "sha256": "913aadac7b1d60a367bf50a8dc3a12531461544d2b3b7ebb92cddfba82e7f09b"
+    },
+    {
+      "path": "data/molecules/2dn1.json",
+      "bytes": 180519,
+      "sha256": "40971442123d650299dd72b403658f695e5b527bc6b69187a275115f0ce6b797"
+    },
+    {
+      "path": "data/molecules/8h9e.json",
+      "bytes": 404864,
+      "sha256": "b4af7c04e3aa729b339b72613593e05a69bc8e830b7d0812e9dbf13ed4fa1bb0"
+    },
+    {
+      "path": "index.html",
+      "bytes": 2506,
+      "sha256": "3e13a7a64387926dfa72e532286f39db43a2176484fa45dddd388e2f89d915d7"
+    },
+    {
+      "path": "robots.txt",
+      "bytes": 26,
+      "sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1"
+    },
+    {
+      "path": "sitemap.xml",
+      "bytes": 150,
+      "sha256": "11ff50c5af6460e2fc30cc208c07485c77aa2141fa894fc560d4aadc1ca32d26"
+    },
+    {
+      "path": "third-party-notices.txt",
+      "bytes": 41737,
+      "sha256": "41c6a257d7172ea12758e8de66b18890e9a6f436807719191bebed7000172224"
+    }
+  ]
+}

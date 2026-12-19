@@ -1,0 +1,603 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-18T08:46:19.243Z",
+  "totalStructuresInDatabase": 3018,
+  "totalStructuresWith3DGeometry": 2975,
+  "summary": {
+    "uniqueAnatomicalConcepts": 3018,
+    "totalMeshPrimitives": 3619,
+    "selectableStructures": 2975,
+    "anatomicalGroups": 585,
+    "completeEducationalRecords": 598,
+    "partialEducationalRecords": 2420,
+    "maleReferenceStructures": 1736,
+    "femaleReferenceStructures": 871,
+    "sharedReferenceStructures": 313,
+    "adaptedGeometryStructures": 0,
+    "deepOrganStudios": 24,
+    "typedRelationshipCount": 2663
+  },
+  "domains": [
+    {
+      "systemId": "skeletal",
+      "displayName": "Skeletal System",
+      "coverageTier": "comprehensive-3d",
+      "databaseStructureCount": 287,
+      "mapped3DStructureCount": 274,
+      "totalMeshPrimitives": 571,
+      "totalTriangles": 662325,
+      "compressedBytes": 5928048,
+      "sexRepresentation": "male-and-female",
+      "internalOrganDepthAvailable": true,
+      "bundleIds": [
+        "atlas-skeletal",
+        "atlas-skeletal-female",
+        "bp3d-dental-arch-male"
+      ],
+      "verifiedHighlights": [
+        "268 male & 270 female individually selectable FMA bones, costal cartilages, intervertebral discs, and teeth",
+        "Includes cranial bones, axial vertebrae, ribcage, appendicular long bones, carpals, metacarpals, tarsals, and phalanges",
+        "Dedicated Dental & Oral Arch Studio (bp3d-dental-arch-male, 33 verified BodyParts3D meshes: 28 permanent teeth with FDI & Universal identifiers, maxillae, mandible, maxillary & mandibular gingiva) plus 8 internal dental tissue records (enamel, dentin, pulp chamber, root canal, cementum, periodontal ligament, alveolar bone, alveolar dental nerves)."
+      ],
+      "missingAssetsAndGaps": [
+        "6 bilateral middle-ear auditory ossicles (malleus, incus, stapes — FMA52751..FMA52756) absent in BodyParts3D 4.0",
+        "Male coccyx absent in male BodyParts3D source (present in female reference skeleton)",
+        "Internal trabecular/medullary marrow cross-section meshes not yet modeled per bone (planned for stencil dissection & HRA pelvis expansion)",
+        "The 4 third molars (wisdom teeth: FDI 18, 28, 38, 48 / Universal #1, #16, #17, #32) are absent in the BodyParts3D reference donor (individual dentition variation, not an application gap). Internal tooth layer meshes (enamel/dentin/pulp) remain information-only."
+      ],
+      "primarySources": [
+        "BodyParts3D 4.0 (CC BY 4.0)",
+        "HuBMAP HRA United Female v1.10 / Visible Human Female CT (CC BY 4.0)",
+        "University of Denver Visible Human Female (CC BY 4.0)"
+      ],
+      "maleStructureCount": 268,
+      "femaleStructureCount": 272,
+      "sharedStructureCount": 1,
+      "deepOrganStudioCount": 1,
+      "curatedKnowledgeCount": 95
+    },
+    {
+      "systemId": "muscular",
+      "displayName": "Muscular System",
+      "coverageTier": "comprehensive-3d",
+      "databaseStructureCount": 465,
+      "mapped3DStructureCount": 465,
+      "totalMeshPrimitives": 575,
+      "totalTriangles": 952655,
+      "compressedBytes": 10797524,
+      "sexRepresentation": "male-and-female",
+      "internalOrganDepthAvailable": true,
+      "bundleIds": [
+        "atlas-muscular",
+        "atlas-muscular-female",
+        "du-lower-limb-female"
+      ],
+      "verifiedHighlights": [
+        "360+ individually selectable skeletal muscles, muscle heads, and tendons with FMA identifiers",
+        "Covers head/facial expression, mastication, neck, rotator cuff, trunk, diaphragm, pelvic floor, and upper/lower extremities",
+        "Genuine Visible Human Female extraocular muscles, knee muscles, menisci, articular cartilage & knee ligaments (HRA v1.10, 44 verified female structures) — strictly zero male-morphed muscles.",
+        "Independent Denver studio with 76 muscle surfaces, 28 bones or groups, 16 cartilage surfaces and 8 ligaments."
+      ],
+      "missingAssetsAndGaps": [
+        "Female trunk and limb muscles remain incomplete in the full-body atlas. Denver lower limbs use a separate specimen frame."
+      ],
+      "primarySources": [
+        "BodyParts3D 4.0 (CC BY 4.0)",
+        "HuBMAP HRA United Female v1.10 (CC BY 4.0)",
+        "University of Denver Visible Human Female (CC BY 4.0)"
+      ],
+      "maleStructureCount": 403,
+      "femaleStructureCount": 136,
+      "sharedStructureCount": 2,
+      "deepOrganStudioCount": 1,
+      "curatedKnowledgeCount": 43
+    },
+    {
+      "systemId": "nervous",
+      "displayName": "Nervous System",
+      "coverageTier": "partial-3d-with-deep-organ",
+      "databaseStructureCount": 692,
+      "mapped3DStructureCount": 691,
+      "totalMeshPrimitives": 688,
+      "totalTriangles": 622724,
+      "compressedBytes": 5749612,
+      "sexRepresentation": "male-and-female",
+      "internalOrganDepthAvailable": true,
+      "bundleIds": [
+        "atlas-nervous",
+        "hra-brain-male",
+        "atlas-nervous-female"
+      ],
+      "verifiedHighlights": [
+        "89 full-body CNS structures (gyri, sulci, brainstem, cerebellum, ventricles, basal nuclei) + 108-region Allen Human Brain 3D Deep Organ sub-atlas (hra-brain-male)",
+        "Genuine Visible Human Female 3D anatomy (316 verified female structures rigidly registered to the female reference skeleton via HRA v1.10)."
+      ],
+      "missingAssetsAndGaps": [
+        "Distal peripheral limb nerve plexuses (brachial, lumbosacral cutaneous branches) and autonomic sympathetic chain ganglia incomplete in BodyParts3D",
+        "Female brain HRA v1.4 available upstream for future comparative import"
+      ],
+      "primarySources": [
+        "BodyParts3D 4.0 (CC BY 4.0)",
+        "HuBMAP HRA Brain Male v1.4 / Allen Human Brain Atlas (CC BY 4.0)",
+        "HuBMAP HRA United Female v1.10 (CC BY 4.0)"
+      ],
+      "maleStructureCount": 372,
+      "femaleStructureCount": 316,
+      "sharedStructureCount": 3,
+      "deepOrganStudioCount": 1,
+      "curatedKnowledgeCount": 52
+    },
+    {
+      "systemId": "cardiovascular",
+      "displayName": "Cardiovascular System",
+      "coverageTier": "partial-3d-with-deep-organ",
+      "databaseStructureCount": 796,
+      "mapped3DStructureCount": 796,
+      "totalMeshPrimitives": 809,
+      "totalTriangles": 829915,
+      "compressedBytes": 7635008,
+      "sexRepresentation": "male-and-female",
+      "internalOrganDepthAvailable": true,
+      "bundleIds": [
+        "atlas-cardiovascular-heart",
+        "atlas-cardiovascular-arteries",
+        "atlas-cardiovascular-veins",
+        "hra-heart-male",
+        "atlas-cardiovascular-heart-female",
+        "atlas-cardiovascular-vessels-female",
+        "hra-heart-female"
+      ],
+      "verifiedHighlights": [
+        "Macro heart + 500+ systemic/pulmonary arterial branches + 300+ systemic/pulmonary/portal venous tributaries",
+        "Dedicated Deep Heart Studio (hra-heart-male v1.3) with all 4 chambers, interventricular septum, Mitral, Tricuspid, Aortic & Pulmonary valves, and 5 papillary muscles",
+        "Genuine Visible Human Female 3D anatomy (120 verified female structures rigidly registered to the female reference skeleton via HRA v1.10)."
+      ],
+      "missingAssetsAndGaps": [
+        "Fine chordae tendineae filaments, SA/AV nodal conduction bundle geometry, and microcirculatory capillary beds pending physiological shader/mesh phase",
+        "Female Heart HRA v1.3 available upstream for future sex-comparative import"
+      ],
+      "primarySources": [
+        "BodyParts3D 4.0 (CC BY 4.0)",
+        "HuBMAP HRA Heart Male v1.3 (CC BY 4.0)",
+        "HuBMAP HRA United Female v1.10 (CC BY 4.0)"
+      ],
+      "maleStructureCount": 674,
+      "femaleStructureCount": 120,
+      "sharedStructureCount": 2,
+      "deepOrganStudioCount": 2,
+      "curatedKnowledgeCount": 8
+    },
+    {
+      "systemId": "respiratory",
+      "displayName": "Respiratory System",
+      "coverageTier": "partial-3d-with-deep-organ",
+      "databaseStructureCount": 170,
+      "mapped3DStructureCount": 170,
+      "totalMeshPrimitives": 170,
+      "totalTriangles": 201063,
+      "compressedBytes": 2983008,
+      "sexRepresentation": "male-and-female",
+      "internalOrganDepthAvailable": true,
+      "bundleIds": [
+        "atlas-respiratory",
+        "hra-lung-male",
+        "atlas-respiratory-female"
+      ],
+      "verifiedHighlights": [
+        "42 full-body upper/lower airway & lobar structures (nasal cartilages, larynx, trachea, main/lobar bronchi, lungs)",
+        "Deep Lung Studio (hra-lung-male v1.4) with 65+ individual bronchopulmonary segments, hilum, and bronchial tree divisions",
+        "Genuine Visible Human Female 3D anatomy (70 verified female structures rigidly registered to the female reference skeleton via HRA v1.10)."
+      ],
+      "missingAssetsAndGaps": [
+        "Microscopic terminal bronchiole and 200 µm alveolar-capillary gas-exchange sac 3D geometry not yet authored (scheduled for Microscopic World phase)"
+      ],
+      "primarySources": [
+        "BodyParts3D 4.0 (CC BY 4.0)",
+        "HuBMAP HRA Lung Male v1.4 (CC BY 4.0)",
+        "HuBMAP HRA United Female v1.10 (CC BY 4.0)"
+      ],
+      "maleStructureCount": 100,
+      "femaleStructureCount": 70,
+      "sharedStructureCount": 0,
+      "deepOrganStudioCount": 1,
+      "curatedKnowledgeCount": 93
+    },
+    {
+      "systemId": "digestive",
+      "displayName": "Digestive System",
+      "coverageTier": "comprehensive-3d",
+      "databaseStructureCount": 141,
+      "mapped3DStructureCount": 133,
+      "totalMeshPrimitives": 172,
+      "totalTriangles": 260428,
+      "compressedBytes": 2940816,
+      "sexRepresentation": "male-and-female",
+      "internalOrganDepthAvailable": true,
+      "bundleIds": [
+        "atlas-digestive",
+        "atlas-digestive-female",
+        "hra-liver-biliary-female"
+      ],
+      "verifiedHighlights": [
+        "54 alimentary & hepatobiliary structures: tongue, salivary glands, pharynx, esophagus, stomach, duodenum, jejunum/ileum, colon segments, liver segments, gallbladder, biliary ducts, and pancreas",
+        "Female Digestive & Hepatobiliary full-body system + dedicated Liver, Gallbladder & Pancreas Deep Organ Studio (HRA v1.2–v1.10)."
+      ],
+      "missingAssetsAndGaps": [
+        "Internal mucosal folds (gastric rugae, plicae circulares, intestinal villi) and microscopic hepatic lobule 3D portal-triad meshes not yet authored",
+        "Visible Human Female stomach and esophagus meshes are not published in HRA v1.10 (present in male BodyParts3D reference)."
+      ],
+      "primarySources": [
+        "BodyParts3D 4.0 (CC BY 4.0)",
+        "HuBMAP HRA United Female v1.10 (CC BY 4.0)"
+      ],
+      "maleStructureCount": 54,
+      "femaleStructureCount": 79,
+      "sharedStructureCount": 0,
+      "deepOrganStudioCount": 1,
+      "curatedKnowledgeCount": 26
+    },
+    {
+      "systemId": "urinary",
+      "displayName": "Urinary System",
+      "coverageTier": "partial-3d-with-deep-organ",
+      "databaseStructureCount": 139,
+      "mapped3DStructureCount": 139,
+      "totalMeshPrimitives": 189,
+      "totalTriangles": 203216,
+      "compressedBytes": 1673276,
+      "sexRepresentation": "male-and-female",
+      "internalOrganDepthAvailable": true,
+      "bundleIds": [
+        "atlas-urinary",
+        "hra-kidney-left-male",
+        "atlas-urinary-female",
+        "hra-kidney-right-male",
+        "hra-kidney-left-female",
+        "hra-kidney-right-female"
+      ],
+      "verifiedHighlights": [
+        "Full-body kidneys, ureters, urinary bladder, and urethra",
+        "Deep Left Kidney Studio (hra-kidney-left-male v1.3) with 25+ internal structures: fibrous capsule, outer cortex, renal columns, medulla, individual renal papillae, minor/major calyces, and hilum",
+        "Genuine Visible Human Female 3D anatomy (87 verified female structures rigidly registered to the female reference skeleton via HRA v1.10).",
+        "Bilateral Deep Kidney Studios (left + right, male and female HRA v1.3 references)."
+      ],
+      "missingAssetsAndGaps": [
+        "Microscopic nephron (glomerular capillary tuft, Bowman capsule, Loop of Henle, vasa recta) 3D geometry not yet authored"
+      ],
+      "primarySources": [
+        "BodyParts3D 4.0 (CC BY 4.0)",
+        "HuBMAP HRA Left Kidney Male v1.3 (CC BY 4.0)",
+        "HuBMAP HRA United Female v1.10 (CC BY 4.0)"
+      ],
+      "maleStructureCount": 52,
+      "femaleStructureCount": 87,
+      "sharedStructureCount": 0,
+      "deepOrganStudioCount": 4,
+      "curatedKnowledgeCount": 104
+    },
+    {
+      "systemId": "endocrine",
+      "displayName": "Endocrine System",
+      "coverageTier": "foundational-3d",
+      "databaseStructureCount": 15,
+      "mapped3DStructureCount": 15,
+      "totalMeshPrimitives": 3,
+      "totalTriangles": 4178,
+      "compressedBytes": 33956,
+      "sexRepresentation": "male-and-female",
+      "internalOrganDepthAvailable": false,
+      "bundleIds": [
+        "atlas-endocrine"
+      ],
+      "verifiedHighlights": [
+        "Thyroid gland, left and right adrenal (suprarenal) glands, plus cross-indexed pituitary gland (hypophysis), pineal body, pancreas, and gonads",
+        "Female pancreas and bilateral ovaries cross-indexed to Endocrine System."
+      ],
+      "missingAssetsAndGaps": [
+        "Four parathyroid glands (~3–5 mm posterior thyroid bodies) and internal adrenal cortex/medulla zone meshes missing",
+        "Female thyroid, parathyroid, and adrenal (suprarenal) glands are not published as standalone meshes in HuBMAP HRA v1.10."
+      ],
+      "primarySources": [
+        "BodyParts3D 4.0 (CC BY 4.0)",
+        "HuBMAP HRA United Female v1.10 (CC BY 4.0)"
+      ],
+      "maleStructureCount": 6,
+      "femaleStructureCount": 9,
+      "sharedStructureCount": 0,
+      "deepOrganStudioCount": 0,
+      "curatedKnowledgeCount": 12
+    },
+    {
+      "systemId": "lymphatic",
+      "displayName": "Lymphatic System",
+      "coverageTier": "partial-3d-with-deep-organ",
+      "databaseStructureCount": 19,
+      "mapped3DStructureCount": 19,
+      "totalMeshPrimitives": 18,
+      "totalTriangles": 27988,
+      "compressedBytes": 282988,
+      "sexRepresentation": "male-and-female",
+      "internalOrganDepthAvailable": true,
+      "bundleIds": [
+        "atlas-lymphatic-immune",
+        "atlas-lymphatic-immune-female"
+      ],
+      "verifiedHighlights": [
+        "Primary/secondary lymphoid organs in full-body frame (Spleen and Thymus lobes) cross-linked to Deep Lymph Node Studio",
+        "Genuine Visible Human Female 3D anatomy (16 verified female structures rigidly registered to the female reference skeleton via HRA v1.10)."
+      ],
+      "missingAssetsAndGaps": [
+        "Systemic lymphatic collecting trunks (thoracic duct, cisterna chyli, right lymphatic duct) and regional lymph node chains absent from BodyParts3D macro mesh set"
+      ],
+      "primarySources": [
+        "BodyParts3D 4.0 (CC BY 4.0)",
+        "HuBMAP HRA / NIH Lymph Node v1.4 (CC BY 4.0)",
+        "HuBMAP HRA United Female v1.10 (CC BY 4.0)"
+      ],
+      "maleStructureCount": 10,
+      "femaleStructureCount": 16,
+      "sharedStructureCount": 0,
+      "deepOrganStudioCount": 0,
+      "curatedKnowledgeCount": 12
+    },
+    {
+      "systemId": "immune",
+      "displayName": "Immune System",
+      "coverageTier": "partial-3d-with-deep-organ",
+      "databaseStructureCount": 19,
+      "mapped3DStructureCount": 19,
+      "totalMeshPrimitives": 7,
+      "totalTriangles": 71188,
+      "compressedBytes": 486448,
+      "sexRepresentation": "male-and-female",
+      "internalOrganDepthAvailable": true,
+      "bundleIds": [
+        "hra-lymph-node-male"
+      ],
+      "verifiedHighlights": [
+        "Deep Lymph Node Immune Micro-Architecture Studio (hra-lymph-node-male v1.4): B-cell lymphoid follicles, T-cell paracortex domain, medulla, capsule, and afferent/efferent lymphatics",
+        "Genuine Visible Human Female 3D anatomy (16 verified female structures rigidly registered to the female reference skeleton via HRA v1.10)."
+      ],
+      "missingAssetsAndGaps": [
+        "Red bone marrow hematopoietic niche 3D micro-environment, Peyer patches, and palatine tonsil internal crypt meshes not yet imported"
+      ],
+      "primarySources": [
+        "HuBMAP HRA / NIH Lymph Node v1.4 (CC BY 4.0)",
+        "BodyParts3D 4.0 Spleen & Thymus (CC BY 4.0)",
+        "HuBMAP HRA United Female v1.10 (CC BY 4.0)"
+      ],
+      "maleStructureCount": 10,
+      "femaleStructureCount": 16,
+      "sharedStructureCount": 0,
+      "deepOrganStudioCount": 1,
+      "curatedKnowledgeCount": 12
+    },
+    {
+      "systemId": "integumentary",
+      "displayName": "Integumentary System",
+      "coverageTier": "foundational-3d",
+      "databaseStructureCount": 38,
+      "mapped3DStructureCount": 38,
+      "totalMeshPrimitives": 28,
+      "totalTriangles": 142406,
+      "compressedBytes": 1619528,
+      "sexRepresentation": "male-and-female",
+      "internalOrganDepthAvailable": false,
+      "bundleIds": [
+        "atlas-integumentary",
+        "atlas-integumentary-female"
+      ],
+      "verifiedHighlights": [
+        "Full-body outer skin envelope and cranial hair reference meshes supporting variable opacity / X-ray ghosting",
+        "Genuine Visible Human Female 3D anatomy (16 verified female structures rigidly registered to the female reference skeleton via HRA v1.10)."
+      ],
+      "missingAssetsAndGaps": [
+        "3D stratified histological skin block (epidermis layers, dermal papillae, eccrine/apocrine sweat glands, pilosebaceous units, Meissner/Pacinian corpuscles) not yet authored"
+      ],
+      "primarySources": [
+        "BodyParts3D 4.0 (CC BY 4.0)",
+        "HuBMAP HRA United Female v1.10 (CC BY 4.0)"
+      ],
+      "maleStructureCount": 22,
+      "femaleStructureCount": 16,
+      "sharedStructureCount": 0,
+      "deepOrganStudioCount": 0,
+      "curatedKnowledgeCount": 13
+    },
+    {
+      "systemId": "reproductive",
+      "displayName": "Reproductive System",
+      "coverageTier": "partial-3d-with-deep-organ",
+      "databaseStructureCount": 115,
+      "mapped3DStructureCount": 115,
+      "totalMeshPrimitives": 193,
+      "totalTriangles": 543601,
+      "compressedBytes": 4785188,
+      "sexRepresentation": "male-and-female",
+      "internalOrganDepthAvailable": true,
+      "bundleIds": [
+        "atlas-reproductive-male",
+        "hra-uterus-female",
+        "atlas-mammary-female",
+        "atlas-reproductive-female",
+        "hra-pelvis-reproductive-female",
+        "hra-mammary-female",
+        "hra-placenta-female",
+        "hra-prostate-pelvis-male"
+      ],
+      "verifiedHighlights": [
+        "12 male reproductive structures in full-body frame (testes, epididymides, ductus deferens, seminal vesicles, prostate, bulbourethral glands)",
+        "Deep Female Uterus & Cervix Studio (hra-uterus-female v1.2) with 9 internal zones: fundus, body, anterior/posterior wall, lower segment, cervix, internal & external os",
+        "Complete Female Pelvic & Reproductive integration (uterus, cervix, vagina, bilateral ovaries & fallopian tubes, 14 uterine/ovarian ligaments) + Female Breast & Mammary Studio (lobes, lactiferous ducts/sinuses, Cooper ligaments) + Male Prostate & Pelvic Studio (18 prostate zones & seminal vesicles) + Separate Pregnancy-Context Placenta Studio."
+      ],
+      "missingAssetsAndGaps": [
+        "Female pelvic floor striated levator ani / coccygeus muscle meshes and external vulvar subcutaneous micro-structures remain unavailable in open CC-BY-4.0 datasets."
+      ],
+      "primarySources": [
+        "BodyParts3D 4.0 (CC BY 4.0)",
+        "HuBMAP HRA Uterus Female v1.2 (CC BY 4.0)",
+        "HuBMAP HRA United Female v1.10 (CC BY 4.0)"
+      ],
+      "maleStructureCount": 44,
+      "femaleStructureCount": 71,
+      "sharedStructureCount": 0,
+      "deepOrganStudioCount": 5,
+      "curatedKnowledgeCount": 52
+    },
+    {
+      "systemId": "sensory",
+      "displayName": "Special Sensory Organs",
+      "coverageTier": "partial-3d-with-deep-organ",
+      "databaseStructureCount": 157,
+      "mapped3DStructureCount": 138,
+      "totalMeshPrimitives": 184,
+      "totalTriangles": 474412,
+      "compressedBytes": 8532020,
+      "sexRepresentation": "male-and-female",
+      "internalOrganDepthAvailable": true,
+      "bundleIds": [
+        "atlas-sensory",
+        "hra-eye-left-male",
+        "atlas-sensory-female",
+        "hra-eye-right-male",
+        "hra-eye-left-female",
+        "hra-eye-right-female",
+        "hra-ear-bony-labyrinth-left",
+        "hra-ear-bony-labyrinth-right",
+        "spl-ear-middle-inner-right"
+      ],
+      "verifiedHighlights": [
+        "29 full-body visual & external auditory structures (eyeballs, lenses, extraocular apparatus, external ear)",
+        "Deep Left Eye Studio (hra-eye-left-male v1.3) with 22+ internal structures: cornea, iris, retina, macula lutea, fovea centralis, optic disc, vitreous humor, trabecular meshwork, conjunctiva",
+        "Genuine Visible Human Female 3D anatomy (46 verified female structures rigidly registered to the female reference skeleton via HRA v1.10).",
+        "Bilateral Deep Eye Studios for both Visible Human donors (left + right, male and female — 4 studios, 23 structures each).",
+        "Multi-part SPL Right Middle & Inner Ear Studio (15 segmented structures: tympanic membrane, malleus, incus, stapes, tensor tympani, stapedius, bony labyrinth, osseous spiral lamina, round window, CN VII facial, CN VIII cochlear & vestibular nerves, carotid/jugular vessels, temporal bone; 3D Slicer License Section B) plus bilateral Zenodo 3355272 micro-CT left & right bony labyrinth studios (CC BY 4.0)."
+      ],
+      "missingAssetsAndGaps": [
+        "Auricle (pinna), external acoustic meatus, auditory (Eustachian) tube, and contralateral left segmented ossicular chain remain information-only (OpenEar library archives are 4–13 GB each; University of Antwerp ear models are non-commercial and rejected).",
+        "Gustatory taste-bud and olfactory cribriform micro-geometry remains unavailable."
+      ],
+      "primarySources": [
+        "BodyParts3D 4.0 (CC BY 4.0)",
+        "HuBMAP HRA Left Eye Male v1.3 (CC BY 4.0)",
+        "HuBMAP HRA United Female v1.10 (CC BY 4.0)"
+      ],
+      "maleStructureCount": 75,
+      "femaleStructureCount": 46,
+      "sharedStructureCount": 17,
+      "deepOrganStudioCount": 7,
+      "curatedKnowledgeCount": 128
+    },
+    {
+      "systemId": "tissues",
+      "displayName": "Tissues",
+      "coverageTier": "ontology-only-missing-3d",
+      "databaseStructureCount": 3,
+      "mapped3DStructureCount": 0,
+      "totalMeshPrimitives": 0,
+      "totalTriangles": 0,
+      "compressedBytes": 0,
+      "sexRepresentation": "none",
+      "internalOrganDepthAvailable": false,
+      "bundleIds": [],
+      "verifiedHighlights": [
+        "Ontology-verified UBERON tissue records seeded (compact cortical bone, trabecular cancellous bone, striated muscle)"
+      ],
+      "missingAssetsAndGaps": [
+        "0 standalone 3D histological tissue-block GLBs in Mission 01 (four canonical tissue micro-blocks — epithelium, connective, muscle, nervous — scheduled for Microscopic World phase)"
+      ],
+      "primarySources": [
+        "EMBL-EBI OLS4 UBERON (CC BY 3.0)"
+      ],
+      "maleStructureCount": 0,
+      "femaleStructureCount": 0,
+      "sharedStructureCount": 0,
+      "deepOrganStudioCount": 0,
+      "curatedKnowledgeCount": 0
+    },
+    {
+      "systemId": "cells",
+      "displayName": "Cells",
+      "coverageTier": "ontology-only-missing-3d",
+      "databaseStructureCount": 4,
+      "mapped3DStructureCount": 0,
+      "totalMeshPrimitives": 0,
+      "totalTriangles": 0,
+      "compressedBytes": 0,
+      "sexRepresentation": "none",
+      "internalOrganDepthAvailable": false,
+      "bundleIds": [],
+      "verifiedHighlights": [
+        "Ontology-verified Cell Ontology (CL) records seeded (cardiomyocyte CL:0000746, erythrocyte CL:0000232, neuron CL:0000540, type I pneumocyte CL:0002062)"
+      ],
+      "missingAssetsAndGaps": [
+        "0 3D cellular GLB meshes in Mission 01 (instanced biconcave erythrocytes, cardiomyocytes, and synaptic neurons scheduled for Microscopic World phase)"
+      ],
+      "primarySources": [
+        "EMBL-EBI OLS4 Cell Ontology CL (CC BY 4.0)"
+      ],
+      "maleStructureCount": 0,
+      "femaleStructureCount": 0,
+      "sharedStructureCount": 0,
+      "deepOrganStudioCount": 0,
+      "curatedKnowledgeCount": 0
+    },
+    {
+      "systemId": "organelles",
+      "displayName": "Organelles",
+      "coverageTier": "ontology-only-missing-3d",
+      "databaseStructureCount": 3,
+      "mapped3DStructureCount": 0,
+      "totalMeshPrimitives": 0,
+      "totalTriangles": 0,
+      "compressedBytes": 0,
+      "sexRepresentation": "none",
+      "internalOrganDepthAvailable": false,
+      "bundleIds": [],
+      "verifiedHighlights": [
+        "Ontology-verified Gene Ontology Cellular Component (GO) records seeded (mitochondrion GO:0005739, cell nucleus GO:0005634, sarcomere GO:0030017)"
+      ],
+      "missingAssetsAndGaps": [
+        "0 3D organelle GLB meshes in Mission 01 (cryo-ET / OpenOrganelle cristae, nuclear pore, ER, and Golgi meshes scheduled for Microscopic World phase)"
+      ],
+      "primarySources": [
+        "EMBL-EBI OLS4 Gene Ontology GO (CC BY 4.0)"
+      ],
+      "maleStructureCount": 0,
+      "femaleStructureCount": 0,
+      "sharedStructureCount": 0,
+      "deepOrganStudioCount": 0,
+      "curatedKnowledgeCount": 0
+    },
+    {
+      "systemId": "molecular",
+      "displayName": "Molecular Structures",
+      "coverageTier": "partial-3d-with-deep-organ",
+      "databaseStructureCount": 12,
+      "mapped3DStructureCount": 12,
+      "totalMeshPrimitives": 12,
+      "totalTriangles": 86768,
+      "compressedBytes": 583456,
+      "sexRepresentation": "sex-neutral",
+      "internalOrganDepthAvailable": true,
+      "bundleIds": [
+        "molecular-hemoglobin-2dn1"
+      ],
+      "verifiedHighlights": [
+        "Real experimental 1.25 Å Human Oxyhemoglobin heterotetramer (RCSB PDB: 2DN1) synthesized via headless Blender 5.3.1 into 12 individually selectable subunits (α1, α2, β1, β2 globin chains + 4 Heme b rings + 4 bound O2 ligands)"
+      ],
+      "missingAssetsAndGaps": [
+        "Additional macromolecular complexes (B-DNA 1BNA, F1Fo-ATP Synthase, Voltage-Gated Nav Channel, Actin-Myosin rigor complex, Phospholipid bilayer) pending subsequent phases"
+      ],
+      "primarySources": [
+        "RCSB Protein Data Bank 2DN1 (CC0 1.0)",
+        "Human Protein Atlas / UniProt P69905 & P68871"
+      ],
+      "maleStructureCount": 0,
+      "femaleStructureCount": 0,
+      "sharedStructureCount": 12,
+      "deepOrganStudioCount": 0,
+      "curatedKnowledgeCount": 12
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+# Secrets, Credentials & Local Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*service-account*.json
+firebase-debug.log*
+.firebaserc.local
+
+# Node / Build / Test Outputs
+node_modules/
+dist/
+dist-pages/
+build/
+.vite/
+.wrangler/
+*.tsbuildinfo
+coverage/
+tsconfig.tsbuildinfo
+test-results/
+playwright-report/
+blob-report/
+
+# Raw Uncompressed 3D Staging & Temp Renders (keep raw multi-100MB sources out of standard Git)
+assets-raw/
+assets-src/
+*.blend1
+*.blend2
+shots/
+tmp/
+temp/
+.cache/
+
+# OS & Editor Noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+.vscode/settings.local.json
+.idea/
